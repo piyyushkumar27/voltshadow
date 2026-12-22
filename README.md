@@ -14,11 +14,11 @@ Is the electricity demand of Northern Virginia's data center buildout visible in
 
 1. **The meter shows the load.** Dominion-zone weather-neutral overnight baseload (02:00–05:00, mild nights) rose **+3,805 MW (+48%)** from 7,884 MW in 2019 to 11,689 MW in 2025. The four peer zones moved **+0.1%** over the same period, and Dominion's night load stands **+3,795 MW** above the path the peers traced. Commercial plus industrial retail sales at Dominion Virginia and NOVEC account for 82–83% of the zone's growth.
 2. **The public facility records are blind spots.** Filtering EPA Clean Air Act permits by the data center industry code **NAICS 518210 misses 24% (17 of 72)** of the sites Virginia DEQ confirms as permitted data centers, and **33% of coordinates (24 of 72)** sit more than 2 km from the state's coordinates for the same site (median difference 280 m).
-3. **A little flexibility replaces most of the storage.** Adding 3.8 GW of flat load to the measured 2025 load curve and holding the 2025 peak of 24,957 MW needs 54.9 GWh of 4-hour batteries on its own. Letting the new load curtail in up to 100 of the highest-load hours cuts that to 5.8 GWh — an **89% battery reduction (54.9 → 5.8 GWh)** for 0.44% of the new load's annual energy.
+3. **A little flexibility replaces most of the storage.** Adding 3.8 GW of flat load to the measured 2025 load curve and holding the 2025 peak of 24,957 MW needs 54.9 GWh of 4-hour batteries on its own. Letting the new load curtail in up to 100 of the highest-load hours cuts that to 5.8 GWh — an **89% battery reduction (54.9 → 5.8 GWh)** for 0.44% of the new load's annual energy (145.9 GWh shed ÷ 33.19 TWh = 3.8 GW × 8,734 measured hours; the 100 hours is a ceiling, and the solver sheds in 88 hours).
 
 ![Dominion's weather-neutral night baseload rose +3,805 MW (+48%) from 2019 to 2025 while four peer zones stayed flat at +0.1%](figures/fig2_meter_proof.png)
 
-Dashboard view of Tab 2 (metric cards and chart rendered from `app.py` and `data/app/`; more views in `screenshots/`):
+Figures rendered from the app's own code/data via AppTest + Kaleido — not browser captures of the hosted URL. More views in `screenshots/`:
 
 ![VoltShadow Tab 2: +3,805 MW (+48%) DOM night baseload and the peer comparison](screenshots/app_tab2_meter.png)
 
@@ -108,7 +108,7 @@ This tab shows a divergence alongside the load ramp. It does not prove the ramp 
 Everything in this section is **modeled** on a measured load curve. A flat block of new load is added to all 8,734 measured hours of 2025, and the total must stay at or below the 2025 peak of 24,957 MW.
 
 - **Battery alone.** At +3.8 GW the smallest 4-hour battery is 13,721 MW / 54.9 GWh.
-- **Battery plus flexibility.** If the new load can shed in up to 100 of the highest-load hours, the battery falls to 1,452 MW / 5.8 GWh (9.4× less energy). The model sheds 146 GWh in 88 hours, which is 0.44% of the new load's annual energy.
+- **Battery plus flexibility.** If the new load can shed in up to 100 of the highest-load hours, the battery falls to 1,452 MW / 5.8 GWh (9.4× less energy). The model sheds 146 GWh in 88 hours (145.9 GWh exactly): 145.9 GWh ÷ 33.19 TWh (3.8 GW × 8,734 measured hours) = 0.44% of the new block's annual energy. The 100-hour cap is an upper limit on dispatchable shed hours, not 100 hours at full 3.8 GW output (which would be 1.14%).
 - **Why: the 18-hour wall.** With no action, +3.8 GW puts the zone above the limit for 289 hours. The longest unbroken run is 18 hours, from 17:00 on 22 January to 11:00 on 23 January 2025. It ends a three-day cold snap: for 55 hours from 04:00 on 21 January the gaps between peaks are too short to recharge, so the battery starts that stretch full and ends it empty.
 - **Where the wall starts.** Up to +2.4 GW the battery is sized by power: one MW of battery per MW of new load. The longest run reaches 18 hours at +3.2 GW. From there to +4.0 GW, each extra MW of load needs about 14 MW of battery.
 - **Siting screen.** 34 substation clusters serve the county's data center parcels. The two with the most estimated load have almost no vacant land nearby: Cumulus + Nimbus (1 ac) and Farmwell (2 ac). Two others combine high estimated load with room to build: DTC (144 ac) and Beaumeade (44 ac).
@@ -144,6 +144,11 @@ Streamlit dashboard  (app.py, four tabs + live battery/curtailment simulator)
 ```
 
 The app reads only `data/app/*.parquet`, makes no network calls, and needs neither DuckDB nor an API key. The raw download cache and the working DuckDB file are git-ignored; the committed tables are enough to run the dashboard and the full test suite.
+
+**Filter definitions used in the figure titles:**
+
+- **Mild months** (all-20-zone chart): April, May and October, averaging hours ending 03:00, 04:00 and 05:00 Eastern (02:00–05:00 local) with **no temperature filter**.
+- **Temperature-filtered nights** (Dominion vs four peers): the same 02:00–05:00 Eastern window, kept only when the zone-average temperature is 12–18 °C and every weather station is 9–21 °C (173–297 qualifying hours per zone-year).
 
 ## Methodology
 
@@ -258,5 +263,5 @@ Tested on Python 3.11 with two sets of packages. The newest: Streamlit 1.68, pan
 | EIA wholesale electricity market archive | PJM day-ahead zonal prices |
 | PJM Base Residual Auction workbooks | Capacity prices, forecast peaks, large-load adjustments |
 | Open-Meteo historical weather | Hourly temperatures |
-| Guidi et al. 2026 (arXiv:2606.05420) | Power density per m² of footprint, for the modeled envelope |
+| [Guidi et al. 2026, "Assessing the Carbon Emissions and Energy Consumption of U.S. Hyperscale Data Centers" (Nature Sustainability / arXiv:2606.05420)](https://doi.org/10.48550/arXiv.2606.05420) | Median 1.56 kW/m², IQR 1.11–2.14, nameplate per building floor area, for the modeled capacity envelope and siting screen |
 | Norris et al. 2025 (Duke Nicholas Institute) | Curtailment-rate method |
