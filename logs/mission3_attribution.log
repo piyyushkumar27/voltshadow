@@ -1,0 +1,207 @@
+
+==============================================================================
+1A. EIA-861 ANNUAL: DELIVERED MWh BY CUSTOMER CLASS
+==============================================================================
+Years 2018-2025; 24,887 utility-state-part rows
+Utility numbers confirmed by name: {'Dominion (VA)': 19876, 'NOVEC': 13640, 'BGE': 1167, 'PEPCO': 15270, 'PPL': 14715}
+NOTE: EIA utility 13781 is Northern States Power Co - Minnesota - NOVEC is 13640.
+
+Delivered energy (bundled + delivery-only), 2019 -> 2025:
+       entity      sector  twh_2019  twh_2025  change_twh  change_pct  change_avg_mw  share_of_entity_growth_pct
+          BGE  Commercial     15.40     14.50       -0.90       -5.83        -102.52                      136.05
+          BGE  Industrial      1.28      1.34        0.06        4.39           6.44                       -8.54
+          BGE Residential     12.71     12.89        0.18        1.43          20.73                      -27.51
+Dominion (VA)  Commercial     45.13     64.62       19.49       43.19       2,224.98                      104.74
+Dominion (VA)  Industrial      6.56      5.50       -1.06      -16.13        -120.77                       -5.68
+Dominion (VA) Residential     29.83     30.01        0.18        0.59          20.18                        0.95
+        NOVEC  Commercial      1.16     12.33       11.17      963.94       1,275.59                      127.05
+        NOVEC  Industrial      2.43      0.00       -2.43     -100.00        -277.88                      -27.68
+        NOVEC Residential      2.26      2.32        0.06        2.45           6.31                        0.63
+        PEPCO  Commercial     15.69     14.66       -1.03       -6.56        -117.55                       88.24
+        PEPCO  Industrial      0.49      0.50        0.01        2.62           1.46                       -1.09
+        PEPCO Residential      8.23      8.08       -0.15       -1.82         -17.12                       12.85
+          PPL  Commercial     14.39     14.10       -0.29       -2.00         -32.91                     -166.47
+          PPL  Industrial      8.17      8.26        0.09        1.07          10.02                       50.67
+          PPL Residential     14.45     14.82        0.37        2.59          42.67                      215.80
+
+Customers and use per customer:
+       entity      sector  customers_2019  customers_2025  customers_change_pct  mwh_per_cust_2019  mwh_per_cust_2025  mwh_per_cust_change_pct  twh_from_more_customers  twh_from_use_per_customer
+          BGE  Commercial      120,743.00      122,615.00                  1.55             127.53             118.26                    -7.27                     0.23                      -1.13
+          BGE  Industrial        5,867.00        6,300.00                  7.38             218.76             212.68                    -2.78                     0.09                      -0.04
+          BGE Residential    1,172,806.00    1,220,644.00                  4.08              10.84              10.56                    -2.55                     0.51                      -0.33
+Dominion (VA)  Commercial      260,250.00      271,320.00                  4.25             173.41             238.17                    37.35                     2.28                      17.21
+Dominion (VA)  Industrial          588.00        1,009.00                 71.60          11,156.34           5,452.92                   -51.12                     3.50                      -4.55
+Dominion (VA) Residential    2,245,174.00    2,408,901.00                  7.29              13.29              12.46                    -6.24                     2.11                      -1.93
+        NOVEC  Commercial       13,302.00       15,077.00                 13.34              87.15             818.03                   838.68                     0.80                      10.37
+        NOVEC  Industrial          153.00            0.00               -100.00          15,910.10                NaN                      NaN                      NaN                        NaN
+        NOVEC Residential      159,993.00      169,027.00                  5.65              14.13              13.70                    -3.03                     0.13                      -0.07
+        PEPCO  Commercial       76,543.00       77,351.00                  1.06             205.02             189.56                    -7.54                     0.16                      -1.19
+        PEPCO  Industrial           13.00           10.00                -23.08          37,471.00          49,989.70                    33.41                    -0.13                       0.14
+        PEPCO Residential      812,817.00      883,572.00                  8.70              10.12               9.14                    -9.69                     0.68                      -0.83
+          PPL  Commercial      181,318.00      189,898.00                  4.73              79.34              74.24                    -6.43                     0.66                      -0.95
+          PPL  Industrial        3,499.00        2,870.00                -17.98           2,334.55           2,876.78                    23.23                    -1.64                       1.73
+          PPL Residential    1,265,281.00    1,311,251.00                  3.63              11.42              11.30                    -1.01                     0.52                      -0.15
+
+Average bundled price, cents/kWh (bundled share shows how much of the class it covers):
+       entity      sector  bundled_price_2019  bundled_price_2025  bundled_share_2025
+          BGE  Commercial               11.39               18.65                0.20
+          BGE  Industrial               10.23               17.30                0.10
+          BGE Residential               12.25               20.19                0.93
+Dominion (VA)  Commercial                7.94                9.84                0.93
+Dominion (VA)  Industrial                6.45                8.53                0.76
+Dominion (VA) Residential               12.06               15.20                1.00
+        NOVEC  Commercial                9.84                9.54                1.00
+        NOVEC  Industrial                6.66                 NaN                 NaN
+        NOVEC Residential               12.53               12.60                1.00
+        PEPCO  Commercial               12.21               19.58                0.18
+        PEPCO  Industrial                9.04               19.46                0.00
+        PEPCO Residential               13.95               21.47                0.92
+          PPL  Commercial               10.53               15.57                0.15
+          PPL  Industrial                5.21               13.70                0.02
+          PPL Residential               13.36               18.60                0.60
+
+Commercial deliveries as average MW, by year:
+entity  Dominion (VA)    NOVEC      BGE    PEPCO      PPL
+year                                                     
+2018         4,944.00   125.00 1,792.00 1,860.00 1,668.00
+2019         5,152.00   132.00 1,758.00 1,791.00 1,642.00
+2020         5,180.00   108.00 1,613.00 1,574.00 1,523.00
+2021         5,766.00   119.00 1,683.00 1,621.00 1,585.00
+2022         6,347.00   640.00 1,677.00 1,664.00 1,604.00
+2023         6,719.00   816.00 1,625.00 1,625.00 1,554.00
+2024         6,853.00 1,128.00 1,660.00 1,656.00 1,582.00
+2025         7,377.00 1,408.00 1,655.00 1,674.00 1,609.00
+
+==============================================================================
+1A-bis. RECLASSIFICATION CHECK AND NON-RESIDENTIAL TOTALS
+==============================================================================
+NOVEC: TWh and customers by class
+      com_twh  ind_twh  com_customers  ind_customers
+year                                                
+2018     1.10     1.94      13,008.00         141.00
+2019     1.16     2.43      13,302.00         153.00
+2020     0.95     3.03      13,532.00         154.00
+2021     1.05     4.02      13,794.00         158.00
+2022     5.60     0.65      14,108.00         150.00
+2023     7.15     0.81      14,466.00          97.00
+2024     9.91     0.02      14,796.00           4.00
+2025    12.33     0.00      15,077.00           0.00
+Dominion (VA): TWh and customers by class
+      com_twh  ind_twh  com_customers  ind_customers
+year                                                
+2018    43.31     7.04     258,702.00         594.00
+2019    45.13     6.56     260,250.00         588.00
+2020    45.50     6.37     262,018.00         578.00
+2021    50.51     7.30     264,794.00         571.00
+2022    55.60     7.55     266,578.00         565.00
+2023    58.86     6.29     268,082.00         618.00
+2024    60.20     5.50     270,764.00         817.00
+2025    64.62     5.50     271,320.00       1,009.00
+
+Commercial + industrial combined (immune to moves between the two classes), 2019 -> 2025:
+       entity  twh_2019  twh_2025  change_twh  change_pct  change_avg_mw  customers_change_pct  mwh_per_cust_change_pct
+Dominion (VA)     51.69     70.12       18.43       35.66       2,104.21                  4.41                    29.94
+        NOVEC      3.59     12.33        8.74      243.22         997.71                 12.05                   206.29
+          BGE     16.68     15.84       -0.84       -5.05         -96.08                  1.82                    -6.74
+        PEPCO     16.18     15.16       -1.02       -6.29        -116.10                  1.05                    -7.26
+          PPL     22.55     22.35       -0.20       -0.89         -22.90                  4.30                    -4.98
+
+Dominion (VA) + NOVEC commercial+industrial retail sales, 2019 -> 2025: +3,102 average MW (at the meter)
+DOM zone all-hours mean load (EIA-930, at the grid):             +3,717 MW
+DOM zone weather-neutral night baseload (Mission 2B):            +3,805 MW
+  retail non-residential growth of the two utilities = 83% of the zone mean-load growth and 82% of the night-baseload growth
+
+==============================================================================
+1B. ALL VIRGINIA UTILITIES: WHERE DID COMMERCIAL GROWTH LAND?
+==============================================================================
+Virginia, all utilities, 2019 -> 2025: commercial +32.6 TWh, residential +0.5 TWh, industrial -4.1 TWh
+  commercial share of the net change: 112%
+ utility_id                     utility_name  com_twh_2019  com_twh_2025  com_change_twh  com_change_avg_mw  com_customers_2025
+      19876     Virginia Electric & Power Co         45.13         64.62           19.49           2,224.98          271,320.00
+      13640      Northern Virginia Elec Coop          1.16         12.33           11.17           1,275.59           15,077.00
+      12260 Mecklenburg Electric Cooperative          0.09          2.27            2.18             248.48            1,901.00
+      99999                  Adjustment 2025          0.01          0.42            0.41              46.98            9,063.00
+      40228       Rappahannock Electric Coop          0.36          0.50            0.14              16.03           10,933.00
+      17066      Shenandoah Valley Elec Coop          0.51          0.57            0.06               6.70           15,536.00
+         84              A & N Electric Coop          0.17          0.19            0.02               2.56            4,450.00
+       2248       Bristol Virginia Utilities          0.18          0.19            0.01               1.29            2,867.00
+
+==============================================================================
+1C. EIA-861M MONTHLY STATE TOTALS: VIRGINIA VS PEER STATES
+==============================================================================
+State-total rows: 525, 2018-01-01 -> 2026-09-01; status of latest month: Preliminary
+Trend of log(VA) - log(MD+PA+DC+NJ), month-of-year dummies, Newey-West SE:
+     sector  n_months first_month last_month  va_minus_peers_pct_per_year  ci95_low  ci95_high  p_value
+Residential       105  2018-01-01 2026-09-01                        -0.28     -0.61       0.06     0.11
+ Commercial       105  2018-01-01 2026-09-01                         8.44      7.81       9.08     0.00
+ Industrial       105  2018-01-01 2026-09-01                        -3.47     -4.49      -2.45     0.00
+
+All-in average retail price, cents/kWh (latest year may be partial):
+state  year  n_months  residential_cents_kwh  commercial_cents_kwh  industrial_cents_kwh
+   DC  2019        12                  12.98                 12.26                  8.22
+   DC  2026         9                  24.96                 23.63                 19.42
+   MD  2019        12                  13.12                  9.97                  7.80
+   MD  2026         9                  21.34                 17.11                 14.80
+   NJ  2019        12                  15.85                 12.23                 10.16
+   NJ  2026         9                  24.14                 17.90                 15.20
+   PA  2019        12                  13.80                  8.71                  6.41
+   PA  2026         9                  21.24                 13.88                 10.76
+   VA  2019        12                  12.07                  8.18                  6.85
+   VA  2026         9                  17.03                 11.24                 10.05
+
+==============================================================================
+2A. COUNTY BUILDING LIST: FLOOR AREA AND STOREYS
+==============================================================================
+Loudoun County data center buildings (county dashboard layer):
+                    buildings  gfa_msqft  missing_gfa
+BUILT_STATUS                                         
+BUILT                     195      38.30            3
+UNDER CONSTRUCTION         50      15.88            0
+
+Built buildings with floor area: 192; matched to a county footprint polygon: 182; footprint polygons >= 1,000 m2 used: 172
+Gross floor area / footprint: p10 0.79, p25 0.98, median 1.01, p75 1.96, p90 2.03
+  aggregate ratio: 1.32 (3.23 km2 floor area on 2.45 km2 footprint)
+  about 1 storey (ratio < 1.3): 102 footprints, 41% of floor area
+  about 2 storeys (1.3-2.5): 60 footprints, 49% of floor area
+  3 or more storeys (>= 2.5): 10 footprints, 10% of floor area
+  median ratio, built before 2020: 1.00; built 2020 or later: 1.92
+
+==============================================================================
+2B. OSM it_power TAGS: VOLUNTEERED CAPACITY (UNVERIFIED)
+==============================================================================
+OSM features in Loudoun with an it_power tag: 83 (83 polygons), sum 3,552 MW IT
+IT kW per m2 of OSM footprint (n=83): p25 1.21, median 2.37, p75 3.41
+IT kW per m2 of county gross floor area (n=81): p25 0.92, median 1.36, p75 2.07
+Tagged polygons by the county status of the buildings inside them:
+                            tagged_polygons    it_mw  county_gfa_km2  aggregate_kw_per_gfa_m2
+county_status                                                                                
+BUILT                                    73 2,869.60            1.72                     1.67
+UNDER CONSTRUCTION / MIXED                8   466.50            0.24                     1.97
+no county building inside                 2   216.00            0.00                      inf
+Tagged built polygons cover 48% of the county's built data center floor area
+
+Locally calibrated IT-capacity envelope (modeled, not measured):
+                                       basis density_quantile  it_kw_per_gfa_m2  built_gfa_km2  it_mw_built  built_plus_construction_gfa_km2  it_mw_built_plus_construction
+county gross floor area x OSM-tag IT density              p25              0.92           3.56     3,278.38                             5.03                       4,637.56
+county gross floor area x OSM-tag IT density           median              1.36           3.56     4,833.27                             5.03                       6,837.10
+county gross floor area x OSM-tag IT density              p75              2.07           3.56     7,362.58                             5.03                      10,415.04
+
+==============================================================================
+2C. COUNTY BUILD-OUT VS DOMINION ZONE NIGHT BASELOAD
+==============================================================================
+Built buildings with a year built: 193 of 195
+      buildings  gfa_added_msqft  cum_buildings  cum_gfa_msqft    dom_mw  dom_night_added_mw  dom_excess_vs_peers_mw
+2019         21             3.97            102          16.93  7,884.00                 NaN                    0.00
+2020         20             3.73            122          20.65  8,270.00              386.00                  807.00
+2021         15             3.20            137          23.85  8,896.00              626.00                  924.00
+2022         15             2.73            152          26.59  9,527.00              631.00                1,396.00
+2023         15             3.34            167          29.92 10,129.00              602.00                2,136.00
+2024         11             2.89            178          32.82 10,812.00              683.00                2,673.00
+2025          9             3.31            187          36.13 11,689.00              877.00                3,795.00
+2026          6             1.70            193          37.83 12,905.00            1,216.00                4,907.00
+
+Levels (n=8): r = 0.979, p = 0.0000  (two trending series; a high r is expected and proves little)
+Year-on-year changes (n=7): r = -0.845, p = 0.017
+2019 -> 2025: county floor area +19.2 M sq ft (+113%); DOM night baseload +3,805 MW (+48%)
+
+Saved c_* tables to DuckDB and data/c_*.csv

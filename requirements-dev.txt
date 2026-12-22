@@ -1,0 +1,12 @@
+# Everything in requirements.txt, plus what the data pipeline, figures and tests need.
+-r requirements.txt
+requests
+statsmodels
+shapely
+pyproj
+geopandas
+duckdb
+openpyxl
+xlrd
+matplotlib
+pytest

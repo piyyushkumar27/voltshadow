@@ -1,0 +1,137 @@
+osm_type,osm_id,type,name,operator,voltage,substation_kind,lat,lon,max_kv
+way,34610867,substation,Pleasant View Substation,Dominion Energy,500000,,39.0771313,-77.5295045,500.0
+way,45836728,substation,Catharpin Delivery Point,,115000,distribution,38.8542946,-77.5682116,115.0
+way,45836738,substation,Loudoun Substation,Dominion Energy,500000;230000;115000,transmission,38.8948329,-77.5681921,500.0
+way,45842781,substation,Brambleton Substation,Dominion Energy,500000;230000;34500;13200,transmission,38.9639315,-77.5490405,500.0
+way,45842846,substation,Pleasant View Substation,Dominion Energy,230000,,39.0757948,-77.5287732,230.0
+way,45858813,substation,Arcola Delivery Point,North Virginia Electric Cooperative,230000,distribution,38.8966224,-77.5698853,230.0
+way,45861026,substation,Cub Run Delivery Point,,230000,distribution,38.8750716,-77.4704256,230.0
+way,46345399,substation,Dulles Substation,,230000;34500;13200,distribution,38.9452803,-77.4312219,230.0
+way,46366963,substation,Walney Substation,,230000;34500,distribution,38.8870802,-77.4577113,230.0
+way,46366976,substation,Sully Substation,,230000;34500,,38.8935823,-77.4115898,230.0
+way,48258624,substation,Sterling Park Substation,Dominion Energy,230000,,38.9946602,-77.4207897,230.0
+way,53533932,substation,Doubs Substation,,500000;230000,transmission,39.2962634,-77.51489,500.0
+way,53536104,substation,Dickerson H Substation,,230000,transmission,39.2076912,-77.4527743,230.0
+way,53536105,substation,Dickerson D Substation,,230000,generation,39.2089029,-77.4626194,230.0
+way,59337972,substation,Ashburn Substation,Dominion Energy,230000,,39.0514051,-77.4982445,230.0
+way,59337974,substation,Beaumeade Substation,Virginia Electric & Power Company,230000,distribution,39.0260449,-77.4563612,230.0
+way,59409859,substation,Reston Substation,Dominion Energy,230000,transmission,38.9529505,-77.3456065,230.0
+way,61699342,substation,Beco Substation,Dominion Energy,230000,distribution,39.0244826,-77.4374543,230.0
+way,62097011,substation,Pender Substation,Dominion Energy,230000,distribution,38.8744609,-77.3721808,230.0
+way,63912129,substation,Aqueduct Substation,,230000,,39.2253752,-77.4414543,230.0
+way,64881331,substation,Discovery Substation,,230000;13200,,38.9197583,-77.4283718,230.0
+way,79612905,substation,Dranesville Substation,Dominion Energy,230000,distribution,38.9794444,-77.3615315,230.0
+way,97351797,substation,,,34500,switching,39.2048661,-77.9241841,34.5
+way,97351803,substation,Feagan's Mill Substation,The Potomac Edison Company,138000,distribution,39.2562471,-77.8728004,138.0
+way,97357667,substation,Lovettsville Substation,,138000,,39.2953878,-77.6326469,138.0
+way,97357668,substation,Millville Substation,FirstEnergy,,distribution,39.2740729,-77.7868575,
+way,107971621,substation,New Road Delivery Point,Dominion Energy,115000,distribution,38.933898,-77.625408,115.0
+way,107973907,substation,Middleburg Substation,Dominion Energy,115000,distribution,38.9592189,-77.7215587,115.0
+way,136789078,substation,Dry Mill South Terminal Station,,230000,transition,39.113973,-77.5983894,230.0
+way,136789079,substation,Breezy Knoll Terminal Station,Virginia Electric and Power Company,230000,transition,39.1397319,-77.6161492,230.0
+way,138661092,substation,Hamilton Substation,,230000,distribution,39.1465621,-77.6804527,230.0
+way,166392209,substation,Leesburg Substation,Virginia Electric & Power Company,34500,distribution,39.1083168,-77.5567968,34.5
+way,216701980,substation,Greenway Substation,Dominion Energy,230000;34500,distribution,39.0040253,-77.4795857,230.0
+way,262931605,substation,Park Center Substation,Virginia Electric and Power Company,230000,,38.9385397,-77.4260589,230.0
+way,300162678,substation,NIVO Substation,Dominion Energy,230000,,39.0237304,-77.4611885,230.0
+way,358986587,substation,Brunswick Substation,Potomac Edison,,distribution,39.3172819,-77.6402859,
+way,369702819,substation,,,,,39.2592623,-77.4769302,
+way,436236811,substation,Clark’s Gap Substation,NOVEC,34500,minor_distribution,39.1190108,-77.6302505,34.5
+way,504125676,substation,Goose Creek Substation,Dominion Energy,500000,transmission,39.0750812,-77.5317536,500.0
+way,537569932,substation,Cochran Mill Delivery Point,,230000,distribution,39.0649007,-77.5399338,230.0
+way,544875082,substation,Herndon Park Substation,,230000,,38.9660143,-77.379075,230.0
+way,587702268,substation,Mosby Substation,,500000,transmission,38.8940469,-77.5645784,500.0
+way,597970834,substation,Enterprise Substation,,230000;34500,industrial,39.0021048,-77.4804146,230.0
+way,660809589,substation,Millville Substation,Potomac Edison,138000,,39.2738135,-77.7878508,138.0
+way,666803294,substation,Stonewater Substation,,230000,switching,39.0573604,-77.5410604,230.0
+way,666803295,substation,Belmont Substation,Virginia Electric and Power Company,230000,switching,39.0582596,-77.5401313,230.0
+way,683255402,substation,Pleasant Valley Delivery Point,,230000,distribution,38.8587372,-77.5067612,230.0
+way,686326401,substation,Yardley Ridge Substation,Virginia Electric & Power Company,230000,switching,38.950157,-77.5183712,230.0
+way,686326402,substation,Poland Road Substation,Virginia Electric and Power Company,230000;34500,distribution,38.9173645,-77.4913272,230.0
+way,686326405,substation,Runway Delivery Point,,230000,distribution,38.976411,-77.4902656,230.0
+way,686326407,substation,Pacific Substation,Dominion Energy,230000;34500,distribution,38.9960095,-77.4383783,230.0
+way,686326411,substation,Shellhorn Substation,Dominion Energy,230000;34500,distribution,38.9988529,-77.4716141,230.0
+way,691717623,substation,Waxpool Substation,Virginia Electric & Power Company,230000;34500,distribution,39.0160818,-77.4802714,230.0
+way,692003687,substation,Subset Hills Substation,,230000,distribution,38.9481447,-77.3283952,230.0
+way,717431813,substation,Edwards Ferry Substation,Dominion Energy,230000,,39.113281,-77.5047878,230.0
+way,717440951,substation,New Road Substation,Virginia Electric and Power Company,230000;115000,transmission,38.9324391,-77.6202034,230.0
+way,717440953,substation,,Dominion Energy,115000,distribution,38.867065,-77.6351264,115.0
+way,729113259,substation,Roundtable Substation,Dominion Energy,230000,distribution,39.0052509,-77.4668099,230.0
+way,737996886,substation,Elklick Substation,,230000,transmission,38.8593182,-77.5071325,230.0
+way,741341610,substation,Sycolin Substation,North Virginia Electric Cooperative,34500,minor_distribution,39.0444741,-77.5821206,34.5
+way,772796432,substation,Charles Town Substation,,,minor_distribution,39.2923634,-77.8621658,
+way,793622739,substation,Cumulus Substation,,230000,distribution,39.0104912,-77.4651146,230.0
+way,805564133,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9523152,-77.3767993,34.5
+way,805564134,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9520445,-77.3861537,34.5
+way,817338834,substation,Davis Drive Substation,Virginia Electric & Power Company,230000,distribution,38.9896291,-77.4118543,230.0
+way,817545699,substation,Stonewater Switching Station,Virginia Electric and Power Company,230000,switching,39.0549719,-77.5392305,230.0
+way,817632571,substation,Gant Substation,NOVEC,230000,industrial,39.054258,-77.5392746,230.0
+way,817632574,substation,Lockridge Substation,Dominion Energy,230000,industrial,38.9970856,-77.4568535,230.0
+way,817632576,substation,Farmwell Substation,Dominion Energy,230000,distribution,39.0152155,-77.468633,230.0
+way,817632577,substation,Buttermilk Substation,Dominion Energy,230000,,39.007695,-77.4573175,230.0
+way,821510626,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,39.0034149,-77.4907118,34.5
+way,821510628,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9967624,-77.4781278,34.5
+way,821510630,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9930533,-77.4651701,34.5
+way,821510631,substation,N06 Wiehle Ave TPSS11,Washington Metropolitan Area Transit Authority,34500;750,traction,38.948897,-77.3414277,34.5
+way,821510632,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9615677,-77.4291247,34.5
+way,835133596,substation,Rollins Substation,NOVEC,,minor_distribution,39.2623299,-77.5975419,
+way,835133607,substation,Beamertown Substation,NOVEC,,minor_distribution,39.2084169,-77.6816165,
+way,884879828,substation,Perimeter Substation,NOVEC,230000,industrial,38.9571745,-77.5076832,230.0
+way,915617467,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,39.0092857,-77.4944169,34.5
+way,934990491,substation,,,34500,minor_distribution,39.0534305,-77.3454021,34.5
+way,948892657,substation,,Virginia Electric & Power Company,34500,minor_distribution,38.9525865,-77.3703139,34.5
+way,979440530,substation,,,115000,distribution,38.9006256,-77.6192088,115.0
+way,990537790,substation,Cabin Run Substation,Virginia Electric & Power Company,230000,switching,38.9566468,-77.5072769,230.0
+way,990537801,substation,Yardley Ridge Substation,NOVEC,230000;34500,industrial,38.9499039,-77.5190769,230.0
+way,990537802,substation,Evergreen Mills Switching Station,Virginia Electric & Power Company,230000,switching,38.9447152,-77.5269014,230.0
+way,990549986,substation,Nimbus Substation,,230000,,39.0123435,-77.4638348,230.0
+way,993488623,substation,,,,minor_distribution,39.1389668,-77.723362,
+way,1010261516,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9535964,-77.3623837,34.5
+way,1013574300,substation,East Charles Town Substation,,,minor_distribution,39.2944281,-77.8358864,
+way,1017984669,substation,,,,,39.2003663,-77.4551213,
+way,1022744253,substation,,,34500,switching,38.9887468,-77.4133726,34.5
+way,1023119016,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.986727,-77.4645301,34.5
+way,1023325525,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9735805,-77.4490883,34.5
+way,1023325526,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9771104,-77.4504116,34.5
+way,1023325527,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9858923,-77.4543861,34.5
+way,1023408784,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9833565,-77.4603001,34.5
+way,1026579678,substation,Mt. Weather Substation,NOVEC,,minor_distribution,39.0600003,-77.8847415,
+way,1026579683,substation,,,,minor_distribution,39.0666302,-77.9046991,
+way,1036446881,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9587427,-77.4117433,34.5
+way,1037852917,substation,Paragon Park Substation,,230000,industrial,39.0171898,-77.4409332,230.0
+way,1044512177,substation,Global Plaza Substation,Dominion Energy,230000,,38.9932625,-77.4346031,230.0
+way,1044512182,substation,Interconnection Substation,Dominion Energy,230000,,39.0201495,-77.4489938,230.0
+way,1064335418,substation,,,,,39.1817594,-77.4103865,
+way,1067004198,substation,Bloomfield Substation,NOVEC,,minor_distribution,39.0478899,-77.8388241,
+way,1088203903,substation,Uunet Substation,,34500,industrial,39.0128237,-77.4708941,34.5
+way,1097856605,substation,,,,minor_distribution,39.3127693,-77.4603778,
+way,1109637590,substation,DTC substation,,230000,distribution,39.0381686,-77.4281994,230.0
+way,1156362218,substation,,,230000,industrial,38.9650774,-77.4913681,230.0
+way,1156362219,substation,Sojourner Substation,Virginia Electric & Power Company,230000,switching,38.9658046,-77.4917917,230.0
+way,1184372973,substation,Wishing Star Substation,,500000;230000,,38.9593587,-77.5489739,500.0
+way,1184372974,substation,Mars Substation,,500000;230000,,38.9528147,-77.4921767,500.0
+way,1184373183,substation,Altair Switching Station,,230000,transmission,39.0640326,-77.5580216,230.0
+way,1184710279,substation,Lincoln Park Substation,Virginia Electric and Power Company,230000,,38.9243393,-77.4278834,230.0
+way,1189685854,substation,Ocean Court Substation,,230000;34500,distribution,38.99494,-77.4382496,230.0
+way,1189685856,substation,Stratus Substation,,230000,,39.0005449,-77.4709524,230.0
+way,1189695517,substation,Thunderball Substation,,230000,industrial,39.0465817,-77.5408682,230.0
+way,1189695518,substation,Northstar Substation,,230000,industrial,38.9518291,-77.5536811,230.0
+way,1191470739,substation,,,230000,distribution,38.9434887,-77.5282183,230.0
+way,1230073589,substation,,,34500,distribution,39.120976,-77.8724161,34.5
+way,1260661091,substation,Aviator Substation,,230000;34500,distribution,38.9233411,-77.4860707,230.0
+way,1292897238,substation,,,230000,industrial,39.0647429,-77.5582275,230.0
+way,1292897240,substation,Trappe Rock Substation,,230000,industrial,39.0519403,-77.5445911,230.0
+way,1301654225,substation,,,230000,,38.9456974,-77.5511149,230.0
+way,1301654226,substation,Racefield Substation,,230000,,38.9463753,-77.5511437,230.0
+way,1302399911,substation,Takeoff Substation,,,yes,38.9023325,-77.4482274,
+way,1324892392,substation,Mechanicstown Substation,,138000,,39.2632525,-77.83467,138.0
+way,1327344940,substation,Bolivar Substation,Potomac Edison,,minor_distribution,39.3184938,-77.7708169,
+way,1442684740,substation,Prentice Substation,,230000,,38.9973327,-77.4605924,230.0
+way,1443922530,substation,Trappe Rock Substation,,230000,transmission,39.051232,-77.5446501,230.0
+way,1453328269,substation,Celestial Substation,,230000,switching,38.9537726,-77.5070549,230.0
+way,1495716233,substation,,,,,39.2878904,-77.7906349,
+way,1511149706,substation,,Washington Metropolitan Area Transit Authority,34500;750,traction,38.9558242,-77.4498008,34.5
+way,1534356803,substation,Broderick Drive Substation,,230000,,39.0063999,-77.4466315,230.0
+way,1543296496,substation,,,230000,distribution,38.9536427,-77.5060466,230.0
+way,1581988137,substation,Northwoods Delivery Point,NOVEC,230000,,38.9785132,-77.491355,230.0
+way,1581988138,substation,Northwoods Substation,,230000,,38.9778565,-77.4917162,230.0

@@ -1,0 +1,4 @@
+sample,distance_to,dc_n,dc_median_m,dc_within_500m,ctl_n,ctl_median_m,ctl_within_500m,prob_a_closer,p_value
+county parcels,substation >= 115 kV,131,402,0.59,903,1518,0.14,0.84,7.6e-36
+county parcels,substation < 115 kV or untagged,131,1732,0.08,903,1777,0.06,0.56,1.2e-02
+county parcels,any substation,131,395,0.61,903,1011,0.18,0.78,6.5e-26

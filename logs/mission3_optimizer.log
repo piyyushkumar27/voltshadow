@@ -1,0 +1,181 @@
+
+==============================================================================
+(a) SYSTEM LEVEL - flat new load on the measured 2025 Dominion zone profile
+==============================================================================
+profile: 8,734 measured hours of 2025 (26 hours missing in EIA-930, not filled)
+history: 2018-07-01 00:00:00 -> 2025-12-31 23:00:00
+historical peak (single threshold): 24,957 MW at 2025-01-23 07:00:00 local
+seasonal thresholds: May-Sep 23,905 MW, Oct-Apr 24,957 MW
+annual maximum MW: {2018: 18111, 2019: 19803, 2020: 20073, 2021: 20493, 2022: 22415, 2023: 22050, 2024: 23220, 2025: 24957, 2026: 25413}
+
+Top of the 2025 load-duration curve (measured)
+ top_hours  load_of_last_hour_mw  gap_to_peak_mw  days_spanned  winter_share_pct
+         1               24957.0             0.0             1             100.0
+        10               23713.0          1244.0             4              70.0
+        20               23431.0          1526.0             8              55.0
+        50               22910.0          2047.0            13              34.0
+       100               22348.0          2609.0            21              33.0
+       200               21584.0          3373.0            36              32.5
+       500               20249.0          4708.0            68              35.2
+      1000               18839.0          6118.0           116              41.2
+
+Curtailment of the new block only when needed (Norris et al. method) - MODEL
+             threshold  growth_mw  hours_curtailed  days_with_curtailment  energy_curtailed_gwh  curtailment_rate_pct  max_cut_mw  mean_cut_pct_of_block_when_on  pct_curtailed_hours_keeping_half  events  mean_event_h  longest_event_h  winter_share_of_hours_pct
+single historical peak       1000                5                      2                  2.66                  0.03      1000.0                          53.18                             40.00       2          2.50                3                     100.00
+single historical peak       2000               45                     12                 23.81                  0.14      2000.0                          26.45                             88.89      12          3.75                7                      31.11
+single historical peak       3800              289                     50                278.23                  0.84      3800.0                          25.34                             86.51      52          5.56               18                      34.26
+        seasonal peaks       1000               40                     10                 16.02                  0.18      1000.0                          40.05                             65.00      10          4.00                7                      12.50
+        seasonal peaks       2000              111                     23                 87.50                  0.50      2000.0                          39.42                             63.96      23          4.83               11                      12.61
+        seasonal peaks       3800              439                     63                558.80                  1.68      3800.0                          33.50                             76.99      65          6.75               18                      22.55
+
+Flat load that fits under the peak at a given curtailment rate - MODEL
+             threshold  curtailment_rate_pct  headroom_mw  headroom_pct_of_peak
+single historical peak                  0.25      2469.82                  9.90
+single historical peak                  0.50      3172.75                 12.71
+single historical peak                  1.00      4036.25                 16.17
+single historical peak                  5.00      7281.45                 29.18
+        seasonal peaks                  0.25      1242.00                  4.98
+        seasonal peaks                  0.50      1997.56                  8.00
+        seasonal peaks                  1.00      2924.79                 11.72
+        seasonal peaks                  5.00      6406.22                 25.67
+
+Curtailment limited to the top K load hours (block shed as needed, up to 100%) - MODEL
+ growth_mw  top_k_hours  hours_over_peak  k_hours_sufficient  mean_reduction_of_block_in_top_k_pct  max_reduction_of_block_pct  energy_shed_in_top_k_gwh  hours_still_over_peak  max_residual_mw  residual_energy_gwh  largest_block_k_hours_can_absorb_mw
+      1000           20                5                True                                  13.3                       100.0                       2.7                      0              0.0                  0.0                               1534.0
+      1000           50                5                True                                   5.3                       100.0                       2.7                      0              0.0                  0.0                               2048.0
+      1000          100                5                True                                   2.7                       100.0                       2.7                      0              0.0                  0.0                               2641.0
+      2000           20               45               False                                  44.6                       100.0                      17.8                     25            466.0                  6.0                               1534.0
+      2000           50               45                True                                  23.8                       100.0                      23.8                      0              0.0                  0.0                               2048.0
+      2000          100               45                True                                  11.9                       100.0                      23.8                      0              0.0                  0.0                               2641.0
+      3800           20              289               False                                  70.8                       100.0                      53.8                    269           2266.0                224.4                               1534.0
+      3800           50              289               False                                  59.9                       100.0                     113.7                    239           1752.0                164.5                               2048.0
+      3800          100              289               False                                  48.8                       100.0                     185.6                    189           1159.0                 92.7                               2641.0
+
+Solving linear programmes (HiGHS) ...
+  battery only, +500 MW: 500 MW / 2.0 GWh
+  battery only, +1,000 MW: 1,000 MW / 4.0 GWh
+  battery only, +1,500 MW: 1,500 MW / 6.0 GWh
+  battery only, +2,000 MW: 2,000 MW / 8.0 GWh
+  battery only, +3,000 MW: 4,385 MW / 17.5 GWh
+  battery only, +3,800 MW: 13,721 MW / 54.9 GWh
+
+Minimum 4-hour battery (85% round trip) to hold the historical peak - MODEL
+ growth_mw  top_k_hours  max_curtail_pct_of_block  bess_mw  bess_gwh  discharge_gwh  equivalent_full_cycles  discharge_hours  curtailed_gwh  curtail_hours  bess_mw_per_mw_growth
+       500            0                         0   500.00      2.00           0.71                    0.38                3           0.00              0                   1.00
+      1000            0                         0  1000.00      4.00           2.66                    0.72                5           0.00              0                   1.00
+      1500            0                         0  1500.00      6.00           7.85                    1.42               19           0.00              0                   1.00
+      2000            0                         0  2000.00      8.00          23.81                    3.23               45           0.00              0                   1.00
+      3000            0                         0  4385.30     17.54         112.68                    6.97              140           0.00              0                   1.46
+      3800            0                         0 13720.88     54.88         278.23                    5.50              289           0.00              0                   3.61
+      1000           20                        25   750.00      3.00           2.41                    0.87                5           0.25              1                   0.75
+      1000           20                        50   500.00      2.00           1.95                    1.06                5           0.71              3                   0.50
+      1000           20                       100     0.00      0.00           0.00                    0.00                0           2.66              5                   0.00
+      1000           50                        25   750.00      3.00           2.41                    0.87                5           0.25              1                   0.75
+      1000           50                        50   500.00      2.00           1.95                    1.06                5           0.71              3                   0.50
+      1000           50                       100     0.00      0.00           0.00                    0.00                0           2.66              5                   0.00
+      1000          100                        25   750.00      3.00           2.41                    0.87                5           0.25              1                   0.75
+      1000          100                        50   500.00      2.00           1.95                    1.06                5           0.71              3                   0.50
+      1000          100                       100     0.00      0.00           0.00                    0.00                0           2.66              5                   0.00
+      2000           20                        25  1500.00      6.00          22.90                    4.14               45           0.91              4                   0.75
+      2000           20                        50  1000.00      4.00          19.90                    5.39               43           3.91              8                   0.50
+      2000           20                       100   466.00      1.86          13.17                    7.67               42          10.63             20                   0.23
+      2000           50                        25  1500.00      6.00          22.90                    4.14               45           0.91              4                   0.75
+      2000           50                        50  1000.00      4.00          19.90                    5.39               43           3.91              9                   0.50
+      2000           50                       100     0.00      0.00           0.00                    0.00                0          23.81             45                   0.00
+      2000          100                        25  1500.00      6.00          22.90                    4.14               45           0.91              4                   0.75
+      2000          100                        50  1000.00      4.00          19.90                    5.39               43           3.91              8                   0.50
+      2000          100                       100     0.00      0.00           0.00                    0.00                0          23.81             45                   0.00
+      3800           20                        25 11660.04     46.64         270.63                    6.29              289           7.60              8                   3.07
+      3800           20                        50  9599.20     38.40         263.03                    7.43              289          15.20              8                   2.53
+      3800           20                       100  6346.67     25.39         255.43                   10.91              281          27.97              8                   1.67
+      3800           50                        25 10629.62     42.52         266.83                    6.81              289          11.40             12                   2.80
+      3800           50                        50  7546.01     30.18         255.62                    9.19              287          22.80             12                   1.99
+      3800           50                       100  3780.56     15.12         226.64                   16.26              271          58.69             21                   0.99
+      3800          100                        25  8053.57     32.21         257.33                    8.66              289          20.90             22                   2.12
+      3800          100                        50  2848.13     11.39         198.62                   18.91              271          83.46             49                   0.75
+      3800          100                       100  1452.08      5.81         135.89                   25.38              226         145.90             88                   0.38
+
+Tradeoff curve: battery MW needed (rows: curtailment allowed; columns: MW of new flat load)
+growth_mw                               1000    2000     3800
+top_k_hours max_curtail_pct_of_block                         
+0           0                         1000.0  2000.0  13721.0
+20          25                         750.0  1500.0  11660.0
+            50                         500.0  1000.0   9599.0
+            100                          0.0   466.0   6347.0
+50          25                         750.0  1500.0  10630.0
+            50                         500.0  1000.0   7546.0
+            100                          0.0     0.0   3781.0
+100         25                         750.0  1500.0   8054.0
+            50                         500.0  1000.0   2848.0
+            100                          0.0     0.0   1452.0
+
+Measured check: 2026 hours above the 24,957 MW record
+year                                                      2026
+hours_measured                                            8183
+last_hour                                  2026-12-09 23:00:00
+threshold_mw                                           24957.0
+hours_above_threshold                                        8
+days_above_threshold                                         3
+max_mw                                                 25413.0
+max_excess_mw                                            456.0
+energy_above_threshold_gwh                                2.04
+dates                       2026-02-09, 2026-07-02, 2026-07-03
+
+==============================================================================
+(b) LOCAL LEVEL - Loudoun data center land attached to the nearest >=115 kV substation
+==============================================================================
+OSM substation polygons >= 115 kV: 94 -> 75 sites after merging polygons within 100 m (52 inside Loudoun)
+sites that sit on a county 'existing substation' parcel: 50 of 52 inside the county
+
+data center parcels: 126; distance to assigned site: median 232 m, p90 1365 m, max 2171 m; sites with at least one parcel: 34
+county building records: 245 (221 on a data center parcel, 24 assigned by their own location)
+pipeline parcels (county 'Proposed'): 177, 54.7 M sq ft; distance to assigned site: median 650 m, max 4479 m
+vacant industrial parcels: 290 (2,302 acres); within 1500 m of a site: 250 (1,913 acres); of those already in the data center pipeline: 21 (294 acres); also classed as data center parcels: 3
+
+clusters with data center parcels: 34; footprint total 2.557 km2 (= Mission 2A total), estimated nameplate 2,838 / 3,989 / 5,472 MW
+unpermitted-gap parcels: 4 on 4 clusters, 77,189 m2 of footprint
+concentration: top 5 clusters by estimated load hold 31% of footprint-estimated MW, top 10 hold 53%
+
+GRID-RELIEF SITING PRIORITY TABLE (top 10; MW are footprint x benchmark = MODELED)
+priority_rank                                    1                     2                                            3                       4                5                        6                       7                                  8                                       9                   10
+name                                DTC substation  Beaumeade Substation  Ocean Court Substation + Pacific Substation  Davis Drive Substation  Beco Substation  Global Plaza Substation  Poland Road Substation  Evergreen Mills Switching Station  Cumulus Substation + Nimbus Substation  Farmwell Substation
+max_kv                                       230.0                 230.0                                        230.0                   230.0            230.0                    230.0                   230.0                              230.0                                   230.0                230.0
+dc_parcels                                     5.0                   7.0                                         10.0                     4.0             11.0                      8.0                     1.0                                1.0                                     5.0                  5.0
+dc_parcel_acres                               88.0                 151.0                                        146.0                   128.0            149.0                    121.0                    48.0                              135.0                                   112.0                123.0
+footprint_m2                              102169.0              156113.0                                     137096.0                127163.0         156169.0                 119984.0                 65175.0                            52070.0                                175871.0             165402.0
+est_mw_low                                   113.0                 173.0                                        152.0                   141.0            173.0                    133.0                    72.0                               58.0                                   195.0                184.0
+est_mw_central                               159.0                 244.0                                        214.0                   198.0            244.0                    187.0                   102.0                               81.0                                   274.0                258.0
+est_mw_high                                  219.0                 334.0                                        293.0                   272.0            334.0                    257.0                   139.0                              111.0                                   376.0                354.0
+est_mw_per_parcel_acre                         1.8                  1.61                                         1.46                    1.55             1.64                     1.55                    2.12                                0.6                                    2.46                 2.09
+osm_tagged_it_mw                              44.0                 366.0                                        114.0                     0.0            201.0                    118.0                     0.0                                0.0                                   499.0                263.0
+county_gfa_built_m2                       105362.0              210435.0                                     188223.0                165959.0         168005.0                 159161.0                 72287.0                            64351.0                                242790.0             225911.0
+county_gfa_under_construction_m2               0.0               30658.0                                      46613.0                     0.0          58922.0                      0.0                     0.0                             2013.0                                 31266.0              13850.0
+pipeline_proposed_m2                      162206.0               42128.0                                     151779.0                233241.0          46540.0                 614675.0                     0.0                            89811.0                                 77847.0                  0.0
+gap_parcels                                    0.0                   0.0                                          0.0                     0.0              1.0                      0.0                     0.0                                0.0                                     0.0                  0.0
+vacant_acres_entitled                         85.5                  16.5                                          0.0                    23.6              5.7                      0.0                    19.4                                0.0                                     0.0                  0.0
+vacant_acres_unentitled                       58.6                  27.5                                         33.8                     8.2             14.5                     22.5                    35.0                               89.9                                     1.2                  1.9
+largest_vacant_parcel_acres                   54.9                  21.5                                          7.5                    23.6              5.2                      6.5                    19.4                               22.5                                     1.2                  1.9
+county_proposed_substations_nearby               1                     1                                            6                       3                2                        7                       0                                  0                                       0                    0
+rank_load                                        9                     4                                            5                       6                3                        7                      21                                 23                                       1                    2
+rank_land                                        2                     9                                           10                      12               17                       16                       6                                  4                                      28                   27
+priority_score                               0.868                 0.838                                        0.809                   0.765            0.735                    0.691                   0.632                              0.632                                   0.603                0.603
+
+For comparison: top 10 by estimated load alone
+                                       name  max_kv  dc_parcels  est_mw_central  osm_tagged_it_mw  vacant_acres  pipeline_proposed_m2  priority_rank
+     Cumulus Substation + Nimbus Substation   230.0         5.0           274.0             499.0           1.0               77847.0              9
+                        Farmwell Substation   230.0         5.0           258.0             263.0           2.0                   0.0             10
+                            Beco Substation   230.0        11.0           244.0             201.0          20.0               46540.0              5
+                       Beaumeade Substation   230.0         7.0           244.0             366.0          44.0               42128.0              2
+Ocean Court Substation + Pacific Substation   230.0        10.0           214.0             114.0          34.0              151779.0              3
+                     Davis Drive Substation   230.0         4.0           198.0               0.0          32.0              233241.0              4
+                    Global Plaza Substation   230.0         8.0           187.0             118.0          22.0              614675.0              6
+                      Enterprise Substation   230.0         5.0           165.0              96.0           6.0                   0.0             14
+                             DTC substation   230.0         5.0           159.0              44.0         144.0              162206.0              1
+  Shellhorn Substation + Stratus Substation   230.0         5.0           155.0             372.0           0.0                1858.0             26
+
+Clusters holding the unpermitted-gap parcels
+                                             name  gap_parcels  gap_parcel_acres  gap_footprint_m2  priority_rank
+                                  Beco Substation          1.0              24.0           28022.0              5
+Goose Creek Substation + Pleasant View Substation          1.0              30.0            8562.0             19
+                         Altair Switching Station          1.0              12.0            7810.0             20
+                          Paragon Park Substation          1.0              54.0           32793.0             24

@@ -1,0 +1,15 @@
+# Settings for running the app inside an embedded preview pane or behind a proxy.
+# CORS and XSRF checks are off so that the page loads when it is framed by another origin.
+# That is acceptable here because the app is read-only: no uploads, no logins, no secrets.
+# Turn both back on if any of those are ever added.
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#b5341f"

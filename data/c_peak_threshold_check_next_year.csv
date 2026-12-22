@@ -1,0 +1,2 @@
+year,hours_measured,last_hour,threshold_mw,hours_above_threshold,days_above_threshold,max_mw,max_excess_mw,energy_above_threshold_gwh,dates
+2026,8183,2026-12-09 23:00:00,24957.0,8,3,25413.0,456.0,2.04,"2026-02-09, 2026-07-02, 2026-07-03"

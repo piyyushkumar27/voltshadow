@@ -1,0 +1,275 @@
+osm_type,osm_id,type,name,operator,voltage,substation_kind,lat,lon
+node,14156477686,mapped_datacenter,Equinix Ashburn DC18,Equinix,,,39.025458,-77.4542815
+node,14448112782,mapped_datacenter,,,,,38.920659,-77.4805257
+way,48242814,mapped_datacenter,Amazon IAD-10,Amazon Web Services,,,39.0216753,-77.4329728
+way,48242816,mapped_datacenter,Amazon IAD-32,Amazon Web Services,,,39.0215693,-77.4347944
+way,52094269,mapped_datacenter,Centersquare IAD1-B,Centersquare,,,39.0238679,-77.4152091
+way,52094270,mapped_datacenter,Centersquare IAD1-A,Centersquare,,,39.0232978,-77.4132123
+way,52094294,mapped_datacenter,Centersquare IAD1-C,Centersquare,,,39.024754,-77.4122043
+way,59294476,mapped_datacenter,STACK NVA01A,Stack Infrastructure,,,39.0046933,-77.4417399
+way,79158387,mapped_datacenter,Digital Realty VA3,Digital Realty,,,38.9484845,-77.3272138
+way,79159494,mapped_datacenter,Evocative IAD1,Evocative,,,38.9488037,-77.3294224
+way,79298926,mapped_datacenter,CoreSite VA1,CoreSite,,,38.9506059,-77.3645496
+way,79818498,mapped_datacenter,CoreSite VA3,CoreSite,,,38.9483343,-77.3724298
+way,221897579,mapped_datacenter,Equinix DC97,Equinix,,,38.9615728,-77.3774178
+way,234722029,mapped_datacenter,Equinix DC2,Equinix,,,39.0163894,-77.4590691
+way,234722720,mapped_datacenter,H5 Ashburn,H5 Data Centers,,,39.0136782,-77.4517194
+way,251716311,mapped_datacenter,,,,,38.9059013,-77.4689724
+way,251716328,mapped_datacenter,Digital Realty IAD30,H5 Data Centers,,,38.9101022,-77.4725679
+way,258343744,mapped_datacenter,Amazon IAD-9,Amazon Web Services,,,38.8997236,-77.4534439
+way,258343748,mapped_datacenter,Amazon IAD-22,Amazon Web Services,,,38.8979047,-77.4551032
+way,258343749,mapped_datacenter,Amazon IAD-1,Amazon Web Services,,,38.8978637,-77.4540825
+way,258519934,mapped_datacenter,H5 IAD31,H5 Data Centers,,,38.9092498,-77.4722751
+way,258519959,mapped_datacenter,H5 IAD32,H5 Data Centers,,,38.9098098,-77.4734603
+way,258520532,mapped_datacenter,,,,,38.908136,-77.4752182
+way,262058094,mapped_datacenter,Menlo Digital MD-VA1,,,,38.9272065,-77.4239326
+way,273895868,mapped_datacenter,Centersquare IAD3,Centersquare,,,38.9809293,-77.4443786
+way,273896089,mapped_datacenter,Centersquare IAD2-A,Centersquare,,,38.9844198,-77.4238096
+way,273896096,mapped_datacenter,CyrusOne NVA4,CyrusOne,,,38.9848664,-77.4256702
+way,273896102,mapped_datacenter,Centersquare IAD2-B,Centersquare,,,38.9836138,-77.4240848
+way,298126010,mapped_datacenter,Digital Realty ACC4,Digital Realty,,,39.0178592,-77.4624708
+way,298127059,mapped_datacenter,Equinix DC1,Equinix,,,39.0155577,-77.4603281
+way,298127361,mapped_datacenter,Equinix DC5,Equinix,,,39.0159629,-77.4612253
+way,298127420,mapped_datacenter,Equinix DC11,Equinix,,,39.0148911,-77.4587995
+way,298242260,mapped_datacenter,Equinix DC3,Equinix,,,39.0223584,-77.4610917
+way,298242335,mapped_datacenter,Digital Realty ACC3,Digital Realty,,,39.01988,-77.4598033
+way,299927846,mapped_datacenter,Amazon IAD-76,Amazon Web Services,,,38.9937936,-77.450509
+way,299929061,mapped_datacenter,Amazon IAD-12,Amazon Web Services,,,38.988724,-77.447671
+way,300162674,mapped_datacenter,Digital Realty ACC5,Digital Realty,,,39.0201584,-77.4631033
+way,300162675,mapped_datacenter,Digital Realty ACC6,Digital Realty,,,39.0210261,-77.4635509
+way,300162689,mapped_datacenter,Lumen Ashburn,Lumen Technologies,,,39.022182,-77.4576094
+way,300163074,mapped_datacenter,Centersquare IAD4-B,Centersquare,,,39.0221679,-77.4535946
+way,300163083,mapped_datacenter,NTT VA1,NTT,,,39.0227436,-77.4548911
+way,300969250,mapped_datacenter,Equinix DC13,Equinix,,,39.0125685,-77.4753993
+way,300969614,mapped_datacenter,Digital Realty IAD14,Digital Realty,,,39.0033364,-77.4870935
+way,300969615,mapped_datacenter,Amazon IAD-6,Amazon Web Services,,,39.0027516,-77.4854486
+way,300969616,mapped_datacenter,Digital Realty IAD12,Digital Realty,,,39.0020229,-77.4833469
+way,300969617,mapped_datacenter,Digital Realty Devin Shafron Building A,Digital Realty,,,39.0027477,-77.4819519
+way,300969619,mapped_datacenter,Digital Realty IAD24,Digital Realty,,,39.0043186,-77.484415
+way,300970759,mapped_datacenter,DataBank IAD1,DataBank,,,39.0154881,-77.4821555
+way,300970761,mapped_datacenter,DataBank IAD4,DataBank,,,39.0154867,-77.4833483
+way,380282154,mapped_datacenter,Visa Operations Center East,Visa,,,39.0487658,-77.4453971
+way,435324552,mapped_datacenter,CyrusOne NVA1/NVA2/NVA3,CyrusOne,,,39.0259023,-77.4144697
+way,435817145,mapped_datacenter,CyrusOne NVA5,CyrusOne,,,39.024356,-77.4341
+way,460050155,mapped_datacenter,Equinix DC10,Equinix,,,39.0210047,-77.4514888
+way,460053028,mapped_datacenter,Amazon Web Services Datacenter Complex,Amazon Web Services,,,39.0263311,-77.4516315
+way,460053030,mapped_datacenter,Amazon Web Services,Amazon Web Services,,,39.0288072,-77.4588379
+way,460056017,mapped_datacenter,Amazon IAD-61,Amazon Web Services,,,38.9158072,-77.4919942
+way,460056018,mapped_datacenter,,,,,38.9865152,-77.4422565
+way,460056019,mapped_datacenter,Amazon IAD-51,Amazon Web Services,,,38.9914123,-77.4365107
+way,460056020,mapped_datacenter,Amazon IAD-56,Amazon Web Services,,,38.9905701,-77.4370586
+way,460056023,mapped_datacenter,Amazon IAD-16,Amazon Web Services,,,38.9906864,-77.4488397
+way,460056024,mapped_datacenter,Amazon IAD-15,Amazon Web Services,,,38.991708,-77.4485641
+way,460175664,mapped_datacenter,QTS Ashburn Moran,Quality Technology Services,,,38.9942215,-77.4482013
+way,460175666,mapped_datacenter,Centersquare IAD4-A,Centersquare,,,39.0217816,-77.4527978
+way,460175672,mapped_datacenter,Amazon IAD-13,Amazon Web Services,,,39.0050516,-77.4856124
+way,463571875,mapped_datacenter,Amazon IAD-78,Amazon Web Services,,,39.0263681,-77.4495202
+way,463571876,mapped_datacenter,Amazon IAD-79,Amazon Web Services,,,39.0263574,-77.4508704
+way,465062052,mapped_datacenter,Amazon IAD-88,Amazon Web Services,,,38.9918083,-77.441172
+way,465062053,mapped_datacenter,Amazon IAD-89,Amazon Web Services,,,38.9909679,-77.4418679
+way,544596573,mapped_datacenter,Amazon IAD-63,Amazon Web Services,,,38.9168991,-77.4932459
+way,545396372,mapped_datacenter,Amazon IAD-62,Amazon Web Services,,,38.9493217,-77.5198747
+way,556599693,mapped_datacenter,Amazon IAD-71,Amazon Web Services,,,39.0279064,-77.4574998
+way,556599694,mapped_datacenter,Amazon IAD-50,Amazon Web Services,,,39.0295615,-77.4596546
+way,556599695,mapped_datacenter,Amazon IAD-60,Amazon Web Services,,,39.0287737,-77.4582461
+way,596690174,mapped_datacenter,Amazon IAD-80,Amazon Web Services,,,39.0271087,-77.4528289
+way,596690175,mapped_datacenter,Equinix DC12,Equinix,,,39.0230155,-77.4497875
+way,597970806,mapped_datacenter,Digital Realty IAD36,Digital Realty,,,39.0015493,-77.4793749
+way,597970809,mapped_datacenter,Digital Realty IAD35,Digital Realty,,,39.0005331,-77.4805775
+way,597970811,mapped_datacenter,Digital Realty IAD37,Digital Realty,,,39.000032,-77.4780146
+way,597970813,mapped_datacenter,Digital Realty IAD38,Digital Realty,,,39.0010841,-77.4772014
+way,610977485,mapped_datacenter,NTT VA2,NTT,,,39.0250127,-77.4576402
+way,649319778,mapped_datacenter,Digital Realty ACC7,Digital Realty,,,39.017472,-77.4656752
+way,649365751,mapped_datacenter,NTT VA3,NTT,,,39.017225,-77.4703718
+way,649365764,mapped_datacenter,Digital Realty ACC9,Digital Realty,,,39.0154331,-77.4673732
+way,693381106,mapped_datacenter,Amazon IAD-68,Amazon Web Services,,,38.9486869,-77.5209516
+way,693381107,mapped_datacenter,Amazon IAD-81,Amazon Web Services,,,38.9483877,-77.5218303
+way,693385812,mapped_datacenter,Google Arcola Building 1,Google,,,38.9432045,-77.5243301
+way,693390022,mapped_datacenter,Amazon IAD-120,Amazon Web Services,,,38.9579165,-77.4980579
+way,693390023,mapped_datacenter,Amazon IAD-121,Amazon Web Services,,,38.9567768,-77.4977837
+way,696978351,mapped_datacenter,,,,,39.011989,-77.4717158
+way,696985482,mapped_datacenter,,,,,38.9995402,-77.4498559
+way,697020849,mapped_datacenter,Amazon IAD-58,Amazon Web Services,,,38.9863003,-77.4418855
+way,697020850,mapped_datacenter,Amazon IAD-57,Amazon Web Services,,,38.9869931,-77.4426325
+way,701923200,mapped_datacenter,QTS Ashburn 1 DC1,Quality Technology Services,,,38.9995277,-77.4501109
+way,701923202,mapped_datacenter,Digital Realty IAD73,Digital Realty,,,39.0066187,-77.4664074
+way,701923203,mapped_datacenter,Digital Realty IAD39,Digital Realty,,,39.0076143,-77.4676305
+way,701923204,mapped_datacenter,Digital Realty ACC10,Digital Realty,,,39.0126563,-77.4656035
+way,701924664,mapped_datacenter,Sentinel Cloud Plaza,GI Partners,,,39.0006465,-77.4398077
+way,701924665,mapped_datacenter,Vantage VA11,Vantage Data Centers,,,39.0023794,-77.4376878
+way,701924667,mapped_datacenter,Amazon IAD-90,Amazon Web Services,,,38.9886031,-77.4116516
+way,701924668,mapped_datacenter,Amazon IAD-91,Amazon Web Services,,,38.9878471,-77.4111191
+way,701924669,mapped_datacenter,Amazon IAD-92,Amazon Web Services,,,38.9869426,-77.4104754
+way,701929066,mapped_datacenter,Amazon IAD-144,Amazon Web Services,,,38.981635,-77.4274289
+way,701930919,mapped_datacenter,CyrusOne NVA8,CyrusOne,,,39.0211789,-77.4132443
+way,701930920,mapped_datacenter,Amazon IAD-98,Amazon Web Services,,,39.0202249,-77.4338857
+way,701930921,mapped_datacenter,Amazon IAD-99,Amazon Web Services,,,39.0191689,-77.4340299
+way,701930929,mapped_datacenter,Amazon IAD-114,Amazon Web Services,,,39.035494,-77.4506986
+way,701930930,mapped_datacenter,Amazon IAD-115,Amazon Web Services,,,39.0362941,-77.4497948
+way,701931819,mapped_datacenter,Amazon IAD-65,Amazon Web Services,,,38.9170108,-77.4943665
+way,701931820,mapped_datacenter,Amazon IAD-150,Amazon Web Services,,,38.9160753,-77.4772518
+way,706726088,mapped_datacenter,Stonewall Creek Business Park,Google,,,39.051467,-77.5394376
+way,708916484,mapped_datacenter,Sabey Ashburn Building C,Sabey Data Centers,,,39.0154219,-77.4782699
+way,710070925,mapped_datacenter,Google Leesburg Building 1,Google,,,39.0526328,-77.5395732
+way,714622339,mapped_datacenter,Google Data Center,Google,,,38.943321,-77.5261637
+way,744491691,mapped_datacenter,Amazon IAD-145,Amazon Web Services,,,38.9825519,-77.4246299
+way,744496741,mapped_datacenter,Amazon IAD-117,Amazon Web Services,,,39.0236982,-77.4190947
+way,744496750,mapped_datacenter,Amazon IAD-116,Amazon Web Services,,,39.0243461,-77.4204393
+way,793087858,mapped_datacenter,Digital Realty IAD41,Digital Realty,,,39.0088059,-77.4582358
+way,793087859,mapped_datacenter,Amazon IAD-118,Amazon Web Services,,,39.0185086,-77.4388362
+way,793622740,mapped_datacenter,Aligned IAD-01,Aligned,,,39.0136079,-77.4705563
+way,793888408,mapped_datacenter,Equinix DC15,Equinix,,,39.0225001,-77.4502558
+way,793888427,mapped_datacenter,Sabey Ashburn Building B,Sabey Data Centers,,,39.0144933,-77.4799773
+way,793888429,mapped_datacenter,NTT VA5,NTT,,,39.0183033,-77.472611
+way,793888430,mapped_datacenter,NTT VA4,NTT,,,39.0198684,-77.4725917
+way,794147654,mapped_datacenter,CloudHQ LC1,CloudHQ,,,39.0102471,-77.4626713
+way,794147655,mapped_datacenter,CloudHQ LC2,CloudHQ,,,39.0117541,-77.4624624
+way,794147657,mapped_datacenter,Amazon IAD-146,Amazon Web Services,,,38.9967211,-77.4355972
+way,796933516,mapped_datacenter,Equinix DC21,Equinix,,,39.0118055,-77.45451
+way,817338831,mapped_datacenter,Amazon IAD-140,Amazon Web Services,,,38.9814552,-77.4175501
+way,817338832,mapped_datacenter,Amazon IAD-141,Amazon Web Services,,,38.9823877,-77.4167858
+way,844374689,mapped_datacenter,,,,,39.050601,-77.5400225
+way,852039781,mapped_datacenter,Amazon IAD-119,Amazon Web Services,,,39.0169314,-77.4393886
+way,886028872,mapped_datacenter,Amazon IAD-129,Amazon Web Services,,,39.0160803,-77.4383818
+way,886330269,mapped_datacenter,Microsoft Leesburg Building 1,Microsoft,,,39.0747869,-77.564129
+way,897226569,mapped_datacenter,Microsoft,Microsoft,,,38.9495184,-77.5594451
+way,897226573,mapped_datacenter,Arcola Tech Park,,,,38.9492681,-77.5556264
+way,897226574,mapped_datacenter,Amazon IAD-125,Amazon Web Services,,,38.9480895,-77.5605449
+way,897226575,mapped_datacenter,Amazon IAD-124,Amazon Web Services,,,38.9498954,-77.5604517
+way,909455922,mapped_datacenter,42310 THUNDERBALL DR,True North Data Solutions,,,39.0441027,-77.5397106
+way,930849744,mapped_datacenter,Amazon IAD-163,Amazon Web Services,,,39.0323054,-77.4297021
+way,954433119,mapped_datacenter,Amazon IAD-175,Amazon Web Services,,,38.9798678,-77.425476
+way,958662382,mapped_datacenter,Amazon IAD-147,Amazon Web Services,,,38.9950101,-77.4353604
+way,983627455,mapped_datacenter,CyrusOne NVA7,CyrusOne,,,39.0263152,-77.4340194
+way,984953813,mapped_datacenter,Amazon IAD-174,Amazon Web Services,,,39.0289143,-77.4274784
+way,984953814,mapped_datacenter,Amazon IAD-164,Amazon Web Services,,,39.0304712,-77.4289455
+way,985207884,mapped_datacenter,Vantage VA12,Vantage Data Centers,,,39.001791,-77.438057
+way,986829280,mapped_datacenter,Microsoft Leesburg Building 2,Microsoft,,,39.0755079,-77.5630354
+way,989735623,mapped_datacenter,Amazon IAD-152,Amazon Web Services,,,38.9165811,-77.479735
+way,989735624,mapped_datacenter,Amazon IAD-151,Amazon Web Services,,,38.9161549,-77.4786984
+way,990537813,mapped_datacenter,Amazon IAD-83,Amazon Web Services,,,38.9479489,-77.5230989
+way,990537821,mapped_datacenter,,Amazon Web Services,,,38.9465392,-77.5221879
+way,990537857,mapped_datacenter,Amazon IAD-122,Amazon Web Services,,,38.9558707,-77.4971865
+way,990537858,mapped_datacenter,CyrusOne Sterling NVA9,CyrusOne,,,38.9579296,-77.5056635
+way,1003348567,mapped_datacenter,QTS Ashburn 3 DC1,Quality Technology Services,,,38.9980776,-77.4754706
+way,1020877488,mapped_datacenter,Amazon IAD-162,Amazon Web Services,,,38.9958502,-77.4712939
+way,1020877489,mapped_datacenter,Amazon IAD-161,Amazon Web Services,,,38.9966044,-77.4732601
+way,1020953454,mapped_datacenter,Digital Loudoun Plaza,,,,39.0048431,-77.4851266
+way,1020953461,mapped_datacenter,Digital Loudoun Plaza,,,,39.0016288,-77.4823625
+way,1022757170,mapped_datacenter,,,,,38.9848368,-77.4259111
+way,1025002889,mapped_datacenter,Digital Realty IAD42,Digital Realty,,,39.0056891,-77.4494637
+way,1037871048,mapped_datacenter,Amazon IAD-601,Amazon Web Services,,,39.0152596,-77.4377755
+way,1064211366,mapped_datacenter,QTS Ashburn Lockridge,Quality Technology Services,,,38.9959297,-77.4562445
+way,1088203906,mapped_datacenter,Amazon IAD-169,Amazon Web Services,,,39.0167452,-77.4520059
+way,1088203907,mapped_datacenter,Amazon IAD-179,Amazon Web Services,,,39.015885,-77.4531399
+way,1088241977,mapped_datacenter,Aligned IAD-02,Aligned,,,39.0104171,-77.4751585
+way,1088241982,mapped_datacenter,IAD,Aligned,,,39.0130484,-77.4730942
+way,1106454555,mapped_datacenter,Amazon IAD-143,Amazon Web Services,,,38.9795634,-77.4174915
+way,1123249721,mapped_datacenter,Equinix DC16,Equinix,,,39.0242346,-77.4522875
+way,1124864831,mapped_datacenter,Microsoft IAD11,Microsoft,,,38.9482582,-77.5559109
+way,1128589933,mapped_datacenter,Microsoft Leesburg Building 3,,,,39.0696487,-77.5607711
+way,1128589934,mapped_datacenter,Microsoft Leesburg Building 4,,,,39.069656,-77.5594332
+way,1134104431,mapped_datacenter,CoreSite VA2,CoreSite,,,38.9514551,-77.363999
+way,1161094246,mapped_datacenter,Amazon IAD-142,Amazon Web Services,,,38.979147,-77.419905
+way,1161730862,mapped_datacenter,,,,,38.9572529,-77.4978409
+way,1173770902,mapped_datacenter,Google Arcola Building 2,Google,,,38.9418116,-77.5274514
+way,1177893426,mapped_datacenter,Amazon IAD-603,Amazon Web Services,,,38.9815474,-77.4193688
+way,1181391920,mapped_datacenter,Amazon IAD-86,Amazon Web Services,,,38.9172562,-77.4956744
+way,1188680247,mapped_datacenter,QTS Ashburn 3 DC2,Quality Technology Services,,,38.9987099,-77.4743264
+way,1188680253,mapped_datacenter,QTS Ashburn 2 DC1,Quality Technology Services,,,38.9953067,-77.455264
+way,1188680254,mapped_datacenter,QTS Ashburn 2 DC2,Quality Technology Services,,,38.9951808,-77.4568191
+way,1188680255,mapped_datacenter,Amazon IAD-192,Amazon Web Services,,,38.98956,-77.4348017
+way,1188691867,mapped_datacenter,NTT VA6,NTT,,,39.017043,-77.4733379
+way,1188691868,mapped_datacenter,NTT VA9,NTT,,,39.0201893,-77.475509
+way,1188691869,mapped_datacenter,DataBank IAD3,DataBank,,,39.0179043,-77.4818188
+way,1188715508,mapped_datacenter,CyrusOne NVA14,CyrusOne,,,39.0195992,-77.4504568
+way,1188715510,mapped_datacenter,Cologix ASH1,Cologix,,,39.0179257,-77.4595164
+way,1222134968,mapped_datacenter,,Amazon Web Services,,,38.9491488,-77.5235942
+way,1227777116,mapped_datacenter,Vantage VA13,Vantage Data Centers,,,39.0032126,-77.440175
+way,1252196797,mapped_datacenter,Amazon IAD-134,Amazon Web Services,,,38.9043442,-77.4524692
+way,1252196798,mapped_datacenter,Amazon IAD-135,Amazon Web Services,,,38.9048369,-77.4547504
+way,1252196799,mapped_datacenter,Amazon IAD-155,Amazon Web Services,,,38.9159004,-77.4905455
+way,1252196800,mapped_datacenter,Amazon IAD-600,Amazon Web Services,,,38.9149908,-77.4909743
+way,1252196826,mapped_datacenter,Amazon IAD-156,Amazon Web Services,,,38.9213052,-77.4858007
+way,1253282099,mapped_datacenter,Amazon IAD-606,Amazon Web Services,,,38.9950569,-77.4710738
+way,1276518679,mapped_datacenter,Amazon IAD-214,Amazon Web Services,,,38.9865317,-77.4351775
+way,1276518684,mapped_datacenter,Aligned IAD-03,Aligned,,,38.9884665,-77.4409278
+way,1276518687,mapped_datacenter,Digital Realty IAD55,Digital Realty,,,38.9921869,-77.4339379
+way,1280340212,mapped_datacenter,AWS,Amazon Web Services,,,38.9473617,-77.5201949
+way,1280340213,mapped_datacenter,Amazon IAD-608,Amazon Web Services,,,38.9835278,-77.4175076
+way,1292897241,mapped_datacenter,42311 THUNDERBALL DR,True North Data Solutions,,,39.0425196,-77.5382898
+way,1292897242,mapped_datacenter,42255 THUNDERBALL DR,True North Data Solutions,,,39.0416534,-77.539212
+way,1292897243,mapped_datacenter,42254 THUNDERBALL DR,True North Data Solutions,,,39.0434964,-77.5408399
+way,1301654223,mapped_datacenter,Amazon IAD-127,Amazon Web Services,,,38.9480346,-77.5589842
+way,1301654224,mapped_datacenter,Amazon IAD-126,Amazon Web Services,,,38.9500822,-77.5588677
+way,1309123033,mapped_datacenter,Equinix DC6,Equinix,,,39.0151965,-77.4595343
+way,1309123034,mapped_datacenter,Equinix DC4,Equinix,,,39.0164403,-77.4619542
+way,1317733642,mapped_datacenter,Digital Realty IAD44,Digital Realty,,,38.960856,-77.4914314
+way,1319637945,mapped_datacenter,Yondr Allegro South,Yondr,,,38.9492572,-77.5498011
+way,1333205263,mapped_datacenter,Microsoft Leesburg Building 5,,,,39.0660153,-77.5585694
+way,1343764880,mapped_datacenter,Amazon IAD-165,Amazon Web Services,,,38.9227671,-77.4278721
+way,1343764881,mapped_datacenter,Amazon IAD-166,Amazon Web Services,,,38.9211238,-77.4265432
+way,1343764882,mapped_datacenter,Amazon IAD-167,Amazon Web Services,,,38.9227105,-77.4263036
+way,1344901567,mapped_datacenter,Amazon IAD-286,Amazon Web Services,,,39.0004483,-77.4607956
+way,1344901568,mapped_datacenter,Amazon IAD-285,Amazon Web Services,,,38.9991321,-77.4607873
+way,1344901569,mapped_datacenter,Digital Realty IAD43,Digital Realty,,,39.0018258,-77.4527034
+way,1344901575,mapped_datacenter,Vantage VA2,Vantage Data Centers,,,38.997949,-77.4302306
+way,1381994242,mapped_datacenter,CloudHQ LC4,CloudHQ,,,39.0023088,-77.4718933
+way,1387391200,mapped_datacenter,True North Data Centers,True North Data Solutions,,,39.0436134,-77.5372623
+way,1387391201,mapped_datacenter,Compass IAD IE,Compass Datacenters,,,39.0442544,-77.5379583
+way,1426663252,mapped_datacenter,Amazon IAD-168,Amazon Web Services,,,38.9231403,-77.4249774
+way,1426663253,mapped_datacenter,Amazon IAD-500,Amazon Web Services,,,38.9364643,-77.4246803
+way,1443187163,mapped_datacenter,CloudHQ LC3,CloudHQ,,,39.0112011,-77.4603947
+way,1443922527,mapped_datacenter,Amazon IAD-668,Amazon Web Services,,,39.0559766,-77.5473343
+way,1443922528,mapped_datacenter,Amazon IAD-667,Amazon Web Services,,,39.0577971,-77.546734
+way,1443922535,mapped_datacenter,STACK NVA06,Stack Infrastructure,,,39.0821895,-77.5651208
+way,1460776170,mapped_datacenter,Amazon IAD-669,Amazon Web Services,,,39.0552634,-77.5447851
+way,1460776171,mapped_datacenter,AWS,Amazon Web Services,,,39.0540969,-77.545995
+way,1460776174,mapped_datacenter,Google Leesburg Building 3,,,,39.0510366,-77.534801
+way,1482076330,mapped_datacenter,Amazon IAD-230,Amazon Web Services,,,38.989461,-77.4497423
+way,1489625232,mapped_datacenter,Vantage VA15,Vantage Data Centers,,,39.0007125,-77.4366571
+way,1518717349,mapped_datacenter,Digital Realty IAD40,Digital Realty,,,39.0062702,-77.4683054
+way,1518761569,mapped_datacenter,Vantage VA14,Vantage Data Centers,,,39.0028892,-77.4393845
+way,1521913707,mapped_datacenter,Amazon IAD-501,Amazon Web Services,,,38.9372482,-77.4258694
+way,1522636324,mapped_datacenter,Equinix DC22,Equinix,,,39.0133911,-77.4537722
+way,1534356804,mapped_datacenter,PowerHouse Pacific Building 1,PowerHouse Data Centers,,,39.0052424,-77.4464282
+way,1534356805,mapped_datacenter,PowerHouse Pacific Building 2,,,,39.0034856,-77.4485787
+way,1543296494,mapped_datacenter,Digital Realty IAD45,Digital Realty,,,38.9626307,-77.4900243
+way,1543931282,mapped_datacenter,Digital Realty ACC2,Digital Realty,,,39.0215698,-77.4592649
+way,1543931283,mapped_datacenter,Equinix DC17,Equinix,,,39.0248907,-77.4534187
+way,1544103415,mapped_datacenter,BlackChamber Tech Park at Brambleton,BlackChamber Group,,,38.9573857,-77.5357398
+way,1544103416,mapped_datacenter,Tech Park at Brambleton,BlackChamber Group,,,38.9566351,-77.5331919
+way,1544104138,mapped_datacenter,CyrusOne NVA11,CyrusOne,,,38.9588464,-77.5026145
+way,1544360246,mapped_datacenter,Sentinel Ashburn - Building 1,Sentinel Data Centers,,,38.9959832,-77.4597423
+way,1544360247,mapped_datacenter,EdgeCore AS02,EdgeCore,,,38.9950727,-77.4459839
+way,1544360248,mapped_datacenter,Vantage VA16,Vantage Data Centers,,,38.9993359,-77.4418377
+way,1544360249,mapped_datacenter,QTS Ashburn 1 DC2,Quality Technology Services,,,38.998138,-77.4489928
+way,1544360250,mapped_datacenter,PowerHouse Pacific Building 3,,,,39.0035927,-77.4467729
+way,1555352690,mapped_datacenter,EdgeCore AS01,EdgeCore,,,39.0217895,-77.4147034
+way,1555352691,mapped_datacenter,Amazon IAD-128,Amazon Web Services,,,39.0229636,-77.4167126
+way,1556781864,mapped_datacenter,NTT VA7,NTT,,,39.0158263,-77.4719884
+way,1560626428,mapped_datacenter,Vantage VA3,Vantage Data Centers,,,39.0775071,-77.5052057
+way,1560627883,mapped_datacenter,Amazon IAD-180,Amazon Web Services,,,38.9811304,-77.4942439
+way,1560641652,mapped_datacenter,Microsoft IAD11,Microsoft,,,38.9497902,-77.5543019
+way,1560641653,mapped_datacenter,Microsoft IAD11,Microsoft,,,38.9510645,-77.5555499
+way,1560817803,mapped_datacenter,Sabey Ashburn Building A,Sabey Data Centers,,,39.0137942,-77.4769259
+way,1560822516,mapped_datacenter,CloudHQ LC5,CloudHQ,,,39.0098775,-77.477021
+way,1560822517,mapped_datacenter,CloudHQ LC11,CloudHQ,,,39.0066448,-77.4776407
+way,1560822518,mapped_datacenter,CloudHQ LC14,CloudHQ,,,39.0060646,-77.4753841
+way,1560822519,mapped_datacenter,CloudHQ LC12,CloudHQ,,,39.0054086,-77.4784366
+way,1560822523,mapped_datacenter,CloudHQ LC8,CloudHQ,,,39.0019963,-77.468439
+way,1560827027,mapped_datacenter,Cologix ASH2,Cologix,,,39.0196443,-77.4581097
+way,1560827941,mapped_datacenter,NTT VA8,NTT,,,39.0187472,-77.4755556
+way,1566629297,mapped_datacenter,STACK NVA06,Stack Infrastructure,,,39.0801856,-77.5649427
+way,1568279137,mapped_datacenter,Sentinel Ashburn - Building 2,Sentinel Data Centers,,,38.9950971,-77.4619617
+way,1568581817,mapped_datacenter,Amazon IAD-157,Amazon Web Services,,,38.9206107,-77.4837387
+way,1568581818,mapped_datacenter,Amazon IAD-158,Amazon Web Services,,,38.9219162,-77.4836647
+way,1568619392,mapped_datacenter,Digital Realty VA3,Digital Realty,,,38.9482752,-77.3276787
+way,1575873853,mapped_datacenter,,,,,38.935397,-77.4267041
+way,1581994484,mapped_datacenter,,Digital Realty,,,38.9581508,-77.4900832
+way,1581994485,mapped_datacenter,,Digital Realty,,,38.9599883,-77.4886501
+way,1582432353,mapped_datacenter,Google Arcola Building 3,Google,,,38.9416296,-77.5319045
+way,1586604437,mapped_datacenter,CyrusOne Sterling NVA10,CyrusOne,,,38.9588604,-77.506093
+way,1589027842,mapped_datacenter,Amazon IAD-327,Amazon Web Services,,,38.921058,-77.4816105
+way,1589027843,mapped_datacenter,Amazon IAD-159,Amazon Web Services,,,38.922953,-77.4835471
+relation,12893102,mapped_datacenter,VeriSign Incorporated,,,,38.9977791,-77.4438607
