@@ -18,6 +18,10 @@ Is the electricity demand of Northern Virginia's data center buildout visible in
 
 ![Dominion's weather-neutral night baseload rose +3,805 MW (+48%) from 2019 to 2025 while four peer zones stayed flat at +0.1%](figures/fig2_meter_proof.png)
 
+Dashboard view of Tab 2 (metric cards and chart rendered from `app.py` and `data/app/`; more views in `screenshots/`):
+
+![VoltShadow Tab 2: +3,805 MW (+48%) DOM night baseload and the peer comparison](screenshots/app_tab2_meter.png)
+
 The short version of the rest of the project:
 
 1. **The federal industry code misses a quarter of the data centers.** Filtering EPA permits by NAICS 518210 finds 55 of the 72 sites that Virginia lists as permitted data centers.
