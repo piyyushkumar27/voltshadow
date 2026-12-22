@@ -1,0 +1,4 @@
+basis,density_quantile,it_kw_per_gfa_m2,built_gfa_km2,it_mw_built,built_plus_construction_gfa_km2,it_mw_built_plus_construction
+county gross floor area x OSM-tag IT density,p25,0.9212727881046677,3.55853055119427,3278.3773624543855,5.033865606332278,4637.5634020899315
+county gross floor area x OSM-tag IT density,median,1.3582208201892745,3.55853055119427,4833.270283911673,5.033865606332278,6837.101072555206
+county gross floor area x OSM-tag IT density,p75,2.0689943496490053,3.55853055119427,7362.579603474305,5.033865606332278,10415.039496393947

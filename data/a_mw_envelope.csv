@@ -1,0 +1,7 @@
+footprint_source,footprint_m2,density,kw_per_m2,nameplate_mw,avg_draw_mw_low,avg_draw_mw_central,avg_draw_mw_high
+county_footprints_ge_1000m2,2556910,p25,1.11,2838,1362,1646,1987
+county_footprints_ge_1000m2,2556910,median,1.56,3989,1915,2313,2792
+county_footprints_ge_1000m2,2556910,p75,2.14,5472,2626,3174,3830
+osm_dc_buildings,3016597,p25,1.11,3348,1607,1942,2344
+osm_dc_buildings,3016597,median,1.56,4706,2259,2729,3294
+osm_dc_buildings,3016597,p75,2.14,6456,3099,3744,4519

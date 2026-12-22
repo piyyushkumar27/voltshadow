@@ -1,8 +1,14 @@
-
+# Runtime for the Streamlit app (app.py). Streamlit Community Cloud installs this file.
+# The app reads data/app/*.parquet only; it needs no database and no network.
+# Each minimum below was installed together on Python 3.11 and passed the full test suite:
+#   streamlit 1.52.0, pandas 2.2.0, numpy 1.26.0, pyarrow 15.0.0, plotly 5.24.0, scipy 1.11.1
+# So did the newest set:
+#   streamlit 1.68.0, pandas 3.1.2, numpy 2.4.6, pyarrow 26.0.1, plotly 7.2.0, scipy 1.17.1
+# streamlit below 1.52 fails: st.metric has no delta_arrow option there (checked on 1.40 to 1.51).
+# scipy 1.11.0 was withdrawn from PyPI, so the minimum is 1.11.1.
 streamlit>=1.52
+pandas>=2.2
+numpy>=1.26
+pyarrow>=15
+plotly>=5.24
 scipy>=1.11.1
-pandas>=2.0
-numpy>=1.24
-pyarrow>=14.0
-plotly>=5.18
-

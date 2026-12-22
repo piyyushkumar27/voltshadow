@@ -1,0 +1,46 @@
+# VoltShadow — what stays out of the repository.
+# Git cannot ignore by file size. The 90 MB rule is enforced by
+# tests/test_voltshadow.py::test_tracked_files_under_90_mb, which fails if any file
+# that these rules leave tracked is 90 MB or larger.
+
+# Raw download cache: about 556 MB in 75 files (largest 27 MB).
+# Rebuilt by the mission scripts (run mission2b_grid_load.py with --refresh).
+data/raw/
+
+# Working database: 64.5 MB, rebuilt by the mission scripts.
+# The app reads the compact export in data/app/ instead.
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# Bulk formats that should never be committed from this project
+*.zip
+*.gz
+*.tar
+*.7z
+*.gpkg
+*.shp
+*.sqlite
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Local settings and editors
+.streamlit/secrets.toml
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Kept in the repository (listed here for clarity, nothing to un-ignore):
+#   data/app/*.parquet   compact app data, about 1 MB in total
+#   data/*.csv           small summary tables
+#   figures/*.png        static figures
+#   *.py, *.md, logs/    code, documentation, last pipeline run logs
+data/.app_build/
