@@ -94,7 +94,7 @@ I add a flat block of new load to every measured hour of 2025 and ask for the sm
 
 For small blocks the battery is sized by power: one MW of battery per MW of load, up to 2.4 GW. Then energy takes over. At 3.8 GW the zone would be above the limit for 289 hours in the year, and the longest unbroken run is 18 hours, on the night of 22 to 23 January 2025 at the end of a three-day cold snap. A 4-hour battery cannot cover an 18-hour run, and over that cold snap the gaps between peaks are too short to recharge. The answer is 13,721 MW and 54.9 GWh, which is about 3.6 MW of battery for each MW of new load.
 
-If the new load can shed in up to 100 of the highest-load hours, the battery falls to 5.8 GWh. The load gives up 0.44% of its annual energy. That trade is the point of the project's last tab: a little flexibility replaces most of the storage.
+If the new load can shed in up to 100 of the highest-load hours, the battery falls to 5.8 GWh. The solver actually sheds 145.9 GWh in 88 hours, which is 0.44% of the new block's annual energy (145.9 GWh ÷ [3.8 GW × 8,734 measured hours = 33.19 TWh]). That trade is the point of the project's last tab: a little flexibility replaces most of the storage.
 
 The limits are one weather year, perfect foresight and no network. It is a lower bound on the battery, not a design.
 

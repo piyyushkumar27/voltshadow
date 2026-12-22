@@ -345,6 +345,11 @@ battery MW, energy = 4 h × MW):
 | Top 100 h, up to 50% | 500 | 1,000 | 2,848 |
 | Top 100 h, up to 100% | 0 | 0 | 1,452 MW / 5.8 GWh |
 
+- At +3.8 GW with 100 curtailment hours allowed, the solver sheds 145.9 GWh in 88
+  hours. Curtailment rate = energy shed ÷ the new block's annual energy =
+  145.9 GWh ÷ (3.8 GW × 8,734 measured hours = 33.19 TWh) = **0.44%**. The 100-hour
+  cap is an upper bound on dispatchable shed hours, not 100 hours at full 3.8 GW
+  output (which would give 0.38 TWh / 33.19 TWh = 1.14%).
 - Battery-only also needs 500 MW for +0.5 GW, 1,500 MW for +1.5 GW and 4,385 MW for
   +3 GW. Up to 2 GW the battery is sized by power (1 MW per MW of new load). Beyond
   that it is sized by energy: cold-snap events last up to 18 hours and a 4-hour
@@ -490,8 +495,11 @@ OpenStreetMap carries unverified `it_power` tags; see Mission 3, workstream 1.
 | OSM `building=data_center` (220 buildings) | 3.02 km² | 3,348 / 4,706 / 6,456 | 1,607 – 4,519 |
 
 Assumptions, all of which move the answer:
-- Density 1.56 kW/m² median, IQR 1.11–2.14, from Guidi et al. 2026 (arXiv:2606.05420,
-  Table S.3.4; 403 US hyperscale facilities, nameplate per building area).
+- Density 1.56 kW/m² median, IQR 1.11–2.14, from Guidi et al. 2026, "Assessing the
+  Carbon Emissions and Energy Consumption of U.S. Hyperscale Data Centers"
+  (Nature Sustainability / [arXiv:2606.05420](https://doi.org/10.48550/arXiv.2606.05420),
+  Table S.3.4; 403 US hyperscale facilities, facility-inclusive nameplate per building
+  floor area). A sensitivity range across the IQR is shown in the nameplate envelope.
 - Utilisation 0.48–0.70 of nameplate.
 - Footprint area is used as building area, as in the benchmark. Mission 3 confirmed
   multi-storey halls (floor area 1.32× footprint).
@@ -512,6 +520,15 @@ Assumptions, all of which move the answer:
 ### Weather-neutral night baseload
 Filter: 02:00–05:00 Eastern, zone temperature 12–18 °C, every station 9–21 °C.
 173–297 qualifying hours per zone-year.
+
+Two filters appear in the figure titles and are distinct:
+- **Temperature-filtered nights** (Dominion vs four peers): hours ending 03:00, 04:00
+  and 05:00 local (02:00–05:00 Eastern), kept only when the zone-average Open-Meteo
+  temperature is 12–18 °C and every station is 9–21 °C.
+- **Mild months** (all-20-PJM-zones chart, `zone_night_shoulder_year`): the same
+  02:00–05:00 Eastern window restricted to April, May and October, with **no
+  temperature filter** — a simpler robustness measure that works for all 20 zones
+  because weather was fetched only for DOM and four peers.
 
 Mean load in MW:
 
