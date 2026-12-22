@@ -13,6 +13,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
+import plotly.io as pio
 import streamlit as st
 from plotly.subplots import make_subplots
 
@@ -44,6 +45,110 @@ NAICS_TITLE = {
 }
 
 st.set_page_config(page_title="VoltShadow", page_icon=":zap:", layout="wide")
+
+# One shared Plotly look for every display figure: transparent paper, warm muted
+# gridlines, consistent sans font and the existing arm colours. Layout only — no
+# figure data or chart geometry is touched.
+pio.templates["voltshadow"] = go.layout.Template(layout=dict(
+    paper_bgcolor="rgba(0,0,0,0)",
+    plot_bgcolor="rgba(0,0,0,0)",
+    font=dict(family="Arial, Helvetica, sans-serif", size=13, color=INK),
+    colorway=[RED, AMBER, BLUE, GREEN, PURPLE],
+    xaxis=dict(gridcolor="#e5ded2", zerolinecolor="#cfc5b6",
+               tickfont=dict(size=11, color="#5d554d")),
+    yaxis=dict(gridcolor="#e5ded2", zerolinecolor="#cfc5b6",
+               tickfont=dict(size=11, color="#5d554d")),
+    legend=dict(font=dict(size=11, color="#5d554d")),
+    title=dict(font=dict(size=15, color=INK)),
+))
+
+# Presentation-only CSS: ivory editorial rhythm, styled metric cards, hairline
+# dividers, tab-bar polish and narrow-viewport stacking. No animation beyond a
+# 150 ms border transition, disabled under prefers-reduced-motion.
+PAGE_CSS = """
+<style>
+.block-container { max-width: 1100px; padding-top: 1.8rem; padding-bottom: 3rem; }
+html, body, .stApp { overflow-x: hidden; }
+header[data-testid="stHeader"] { background: transparent; }
+
+.vs-hero {
+  background: linear-gradient(105deg, rgba(181,52,31,0.075), rgba(250,248,244,0) 72%);
+  border-left: 3px solid #b5341f;
+  border-radius: 0 6px 6px 0;
+  padding: 14px 20px 16px;
+  margin: 0 0 16px;
+}
+.vs-kicker {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.16em;
+  text-transform: uppercase; color: #8a6f61; margin: 0 0 6px;
+}
+.vs-title {
+  font-size: 2.0rem !important; font-weight: 700 !important;
+  letter-spacing: -0.025em; line-height: 1.2; color: #24211e !important;
+  margin: 0 0 8px !important;
+}
+.vs-subtitle { font-size: 0.95rem; line-height: 1.5; color: #3a352f; margin: 0 0 6px !important; }
+.vs-source { font-size: 0.76rem; line-height: 1.45; color: #6e6359; margin: 0 !important; }
+
+[data-testid="stTabs"] { margin-top: 8px; }
+[data-testid="stTabs"] [role="tab"] {
+  font-size: 0.82rem; font-weight: 600; letter-spacing: 0.01em;
+  padding: 8px 14px; color: #6e6359;
+}
+[data-testid="stTabs"] [aria-selected="true"] {
+  color: #b5341f; border-bottom: 2px solid #b5341f;
+}
+
+[data-testid="stMetric"] {
+  background: #ffffff; border: 1px solid #e2dacd; border-radius: 6px;
+  padding: 12px 14px; transition: border-color 150ms ease;
+}
+[data-testid="stMetric"]:hover { border-color: #b5341f; }
+[data-testid="stMetricLabel"] {
+  font-size: 0.66rem !important; font-weight: 700 !important;
+  text-transform: uppercase; letter-spacing: 0.09em;
+  color: #6e6359 !important;
+}
+[data-testid="stMetricValue"] {
+  font-size: 1.6rem !important; font-weight: 700 !important;
+  font-variant-numeric: tabular-nums; letter-spacing: -0.02em;
+  color: #24211e !important;
+}
+[data-testid="stMetricDelta"] { font-size: 0.74rem !important; color: #6e6359 !important; }
+
+[data-testid="stSubheader"] { margin-top: 24px !important; margin-bottom: 8px !important; }
+h2, h3, h4 { letter-spacing: -0.015em; }
+hr { border: 0; border-top: 1px solid #e2dacd !important; margin: 24px 0 !important; }
+[data-testid="stCaptionContainer"] { margin: 8px 0 16px !important; }
+.js-plotly-plot .xtick text, .js-plotly-plot .ytick text,
+[data-testid="stDataFrame"], [data-testid="stTable"] { font-variant-numeric: tabular-nums; }
+[data-testid="stDataFrame"], [data-testid="stTable"] { max-width: 100%; overflow-x: auto; }
+
+@media (max-width: 640px) {
+  .block-container { padding: 1rem 0.75rem 2rem; }
+  .vs-title { font-size: 1.45rem !important; }
+  [data-testid="stHorizontalBlock"] { flex-wrap: wrap; gap: 8px; }
+  [data-testid="column"] { min-width: 0; flex: 1 1 100%; }
+  [data-testid="stMetric"] { width: 100%; }
+  [data-testid="stMetricValue"] { font-size: 1.35rem !important; }
+  [data-testid="stTabs"] [role="tab"] { font-size: 0.74rem; padding: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-testid="stMetric"] { transition: none !important; }
+}
+</style>
+"""
+
+HERO_HTML = f"""
+<div class="vs-hero">
+  <div class="vs-kicker">PJM GRID AUDIT · 2019–2025</div>
+  <h1 class="vs-title">VoltShadow — Northern Virginia's data center load, measured</h1>
+  <p class="vs-subtitle">Public permits, hourly PJM load and retail sales for Loudoun County's
+    "Data Center Alley" and the Dominion zone — a measured divergence, not proof of what caused it.</p>
+  <p class="vs-source">Live data source: EPA ECHO, Virginia DEQ, Loudoun County GIS, OpenStreetMap,
+    EIA-930/861 and PJM auction workbooks, read from compact exports in data/app/.</p>
+</div>
+"""
 
 
 # ------------------------------------------------------------------ data access
@@ -92,7 +197,7 @@ def short(name: str) -> str:
 
 def style(fig, title=None, height=380, legend_y=-0.2, **layout):
     fig.update_layout(
-        template="plotly_white", height=height, font=dict(size=13, color=INK),
+        template="voltshadow", height=height, font=dict(size=13, color=INK),
         margin=dict(l=10, r=10, t=56 if title else 36, b=10),
         title=dict(text=title, font=dict(size=15), x=0, xanchor="left") if title else None,
         legend=dict(orientation="h", y=legend_y, x=0), **layout)
@@ -1215,7 +1320,7 @@ toward land pushes them down.
 
 # ================================================================== page
 def main():
-    st.title("VoltShadow — Northern Virginia's data center load, measured")
+    st.markdown(PAGE_CSS + HERO_HTML, unsafe_allow_html=True)
     st.markdown(
         "An audit of Loudoun County's \"Data Center Alley\" and the PJM Dominion (DOM) zone built entirely "
         "from public records: EPA and Virginia DEQ permits, county land records, OpenStreetMap, EIA hourly "

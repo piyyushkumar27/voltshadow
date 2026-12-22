@@ -11,5 +11,11 @@ enableXsrfProtection = false
 gatherUsageStats = false
 
 [theme]
+# Ivory editorial palette, matched to the red accent and dark ink of figures/fig1…fig4.
+# Text #24211e on #faf8f4 ≈ 15:1 contrast; primary #b5341f on #faf8f4 ≈ 6.5:1 (WCAG AA).
 base = "light"
 primaryColor = "#b5341f"
+backgroundColor = "#faf8f4"
+secondaryBackgroundColor = "#f1ece3"
+textColor = "#24211e"
+font = "sans serif"
